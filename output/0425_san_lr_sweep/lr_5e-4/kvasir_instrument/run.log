@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: kvasir_instrument  (C=2)
+Train pool: 472, Val: 118
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 3, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 62.33  (others=92.8 | tool=31.8)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0005
+======================================================================
+Shot 1/64: loss=0.6931  w=1(0.317) l=11(0.183)  mIoU=62.33  box=0.098  (eval skipped)  (0s)
+Shot 2/64: loss=0.6924  w=1(0.301) l=3(0.199)  mIoU=62.33  box=0.383  (eval skipped)  (0s)
+Shot 3/64: loss=0.6952  w=3(0.251) l=0(0.249)  mIoU=62.33  box=0.234  (eval skipped)  (0s)
+Shot 4/64: loss=0.6950  w=2(0.476) l=0(0.024)  mIoU=62.28  box=0.083  others=92.8 | tool=31.7  (7s)
+Shot 5/64: loss=0.6943  w=3(0.274) l=0(0.226)  mIoU=62.28  box=0.043  (eval skipped)  (0s)
+Shot 6/64: loss=0.6940  w=2(0.432) l=1(0.068)  mIoU=62.28  box=0.103  (eval skipped)  (0s)
+Shot 7/64: loss=0.7618  w=2(0.328) l=1(0.172)  mIoU=62.28  box=0.095  (eval skipped)  (0s)
+Shot 8/64: loss=0.7910  w=1(0.880) l=11(0.000)  mIoU=62.37  box=0.074  others=92.8 | tool=31.9  (7s)
+Shot 9/64: loss=0.8059  w=1(1.000) l=2(0.000)  mIoU=62.37  box=0.093  (eval skipped)  (0s)
+Shot 10/64: loss=0.6921  w=3(0.271) l=0(0.229)  mIoU=62.37  box=0.043  (eval skipped)  (0s)
+Shot 11/64: loss=0.6944  w=0(0.310) l=3(0.190)  mIoU=62.37  box=0.069  (eval skipped)  (0s)
+Shot 12/64: loss=0.6927  w=2(0.289) l=0(0.211)  mIoU=62.36  box=0.139  others=92.8 | tool=31.9  (7s)
+Shot 13/64: loss=0.6931  w=11(0.293) l=0(0.207)  mIoU=62.36  box=0.165  (eval skipped)  (0s)
+Shot 14/64: loss=0.6932  w=2(0.270) l=6(0.230)  mIoU=62.36  box=0.110  (eval skipped)  (1s)
+Shot 15/64: loss=0.6909  w=3(0.452) l=0(0.048)  mIoU=62.36  box=0.070  (eval skipped)  (0s)
+Shot 16/64: loss=0.6938  w=0(1.000) l=3(0.000)  mIoU=62.41  box=0.078  others=92.8 | tool=32.0  (7s)
+Shot 17/64: loss=0.6926  w=3(0.271) l=1(0.229)  mIoU=62.41  box=0.093  (eval skipped)  (0s)
+Shot 18/64: loss=0.6904  w=3(0.280) l=0(0.220)  mIoU=62.41  box=0.059  (eval skipped)  (0s)
+Shot 19/64: loss=0.6890  w=11(0.316) l=0(0.184)  mIoU=62.41  box=0.117  (eval skipped)  (0s)
+Shot 20/64: loss=0.6887  w=3(0.353) l=0(0.147)  mIoU=62.66  box=0.123  others=92.8 | tool=32.5  (7s)
+Shot 21/64: loss=0.6898  w=3(0.323) l=1(0.177)  mIoU=62.66  box=0.050  (eval skipped)  (0s)
+Shot 22/64: loss=0.6845  w=2(0.457) l=1(0.043)  mIoU=62.66  box=0.066  (eval skipped)  (0s)
+Shot 23/64: loss=0.6988  w=1(0.337) l=11(0.163)  mIoU=62.66  box=0.101  (eval skipped)  (0s)
+Shot 24/64: loss=0.6812  w=3(0.427) l=0(0.073)  mIoU=62.31  box=0.086  others=92.4 | tool=32.2  (7s)
+Shot 25/64: loss=0.6806  w=2(0.351) l=1(0.149)  mIoU=62.31  box=0.101  (eval skipped)  (0s)
+Shot 26/64: loss=0.6716  w=2(0.349) l=0(0.151)  mIoU=62.31  box=0.091  (eval skipped)  (0s)
+Shot 27/64: loss=0.6688  w=3(0.432) l=0(0.068)  mIoU=62.31  box=0.051  (eval skipped)  (0s)
+Shot 28/64: loss=0.7098  w=1(0.292) l=11(0.208)  mIoU=59.88  box=0.085  others=90.8 | tool=29.0  (7s)
+Shot 29/64: loss=0.6761  w=11(0.764) l=0(0.265)  mIoU=59.88  box=0.099  (eval skipped)  (0s)
+Shot 30/64: loss=0.7413  w=0(1.000) l=3(0.000)  mIoU=59.88  box=0.025  (eval skipped)  (0s)
+Shot 31/64: loss=0.7207  w=1(0.281) l=3(0.219)  mIoU=59.88  box=0.095  (eval skipped)  (0s)
+Shot 32/64: loss=0.7309  w=1(0.345) l=3(0.155)  mIoU=59.59  box=0.145  others=90.4 | tool=28.8  (7s)
+Shot 33/64: loss=0.7190  w=1(0.283) l=3(0.217)  mIoU=59.59  box=0.113  (eval skipped)  (1s)
+Shot 34/64: loss=0.6553  w=3(0.446) l=0(0.054)  mIoU=59.59  box=0.071  (eval skipped)  (0s)
+Shot 35/64: loss=0.7252  w=0(0.288) l=3(0.212)  mIoU=59.59  box=0.137  (eval skipped)  (0s)
+Shot 36/64: loss=0.7200  w=0(0.265) l=3(0.235)  mIoU=59.98  box=0.124  others=90.8 | tool=29.1  (7s)
+Shot 37/64: loss=0.6582  w=3(0.325) l=0(0.175)  mIoU=59.98  box=0.088  (eval skipped)  (0s)
+Shot 38/64: loss=0.6710  w=2(0.282) l=1(0.218)  mIoU=59.98  box=0.291  (eval skipped)  (0s)
+Shot 39/64: loss=0.7271  w=0(0.299) l=3(0.201)  mIoU=59.98  box=0.110  (eval skipped)  (0s)
+Shot 40/64: loss=0.7158  w=0(0.303) l=11(0.197)  mIoU=60.03  box=0.160  others=90.9 | tool=29.1  (7s)
+Shot 41/64: loss=0.6630  w=3(0.412) l=0(0.088)  mIoU=60.03  box=0.112  (eval skipped)  (0s)
+Shot 42/64: loss=0.6688  w=3(0.372) l=0(0.128)  mIoU=60.03  box=0.061  (eval skipped)  (0s)
+Shot 43/64: loss=0.7313  w=0(1.000) l=3(0.000)  mIoU=60.03  box=0.329  (eval skipped)  (0s)
+Shot 44/64: loss=0.6719  w=3(0.423) l=0(0.077)  mIoU=60.10  box=0.076  others=91.0 | tool=29.2  (7s)
+Shot 45/64: loss=0.6732  w=3(0.362) l=0(0.138)  mIoU=60.10  box=0.091  (eval skipped)  (0s)
+Shot 46/64: loss=0.7134  w=0(0.292) l=3(0.208)  mIoU=60.10  box=0.133  (eval skipped)  (0s)
+Shot 47/64: loss=0.6730  w=11(0.450) l=0(0.050)  mIoU=60.10  box=0.036  (eval skipped)  (0s)
+Shot 48/64: loss=0.7069  w=1(0.429) l=3(0.071)  mIoU=60.18  box=0.161  others=91.0 | tool=29.4  (7s)
+Shot 49/64: loss=0.6808  w=2(0.407) l=1(0.093)  mIoU=60.18  box=0.088  (eval skipped)  (0s)
+Shot 50/64: loss=0.7198  w=0(1.000) l=3(0.000)  mIoU=60.18  box=0.061  (eval skipped)  (0s)
+Shot 51/64: loss=0.6700  w=11(0.273) l=0(0.227)  mIoU=60.18  box=0.146  (eval skipped)  (0s)
+Shot 52/64: loss=0.6642  w=3(0.322) l=0(0.178)  mIoU=60.28  box=0.145  others=90.9 | tool=29.6  (7s)
+Shot 53/64: loss=0.6627  w=3(0.311) l=0(0.189)  mIoU=60.28  box=0.132  (eval skipped)  (0s)
+Shot 54/64: loss=0.6642  w=3(0.254) l=0(0.246)  mIoU=60.28  box=0.084  (eval skipped)  (0s)
+Shot 55/64: loss=0.6660  w=3(0.382) l=1(0.118)  mIoU=60.28  box=0.127  (eval skipped)  (0s)
+Shot 56/64: loss=0.6645  w=11(0.482) l=0(0.018)  mIoU=59.47  box=0.046  others=90.0 | tool=28.9  (7s)
+Shot 57/64: loss=0.6624  w=3(0.284) l=0(0.216)  mIoU=59.47  box=0.070  (eval skipped)  (0s)
+Shot 58/64: loss=0.6455  w=3(0.335) l=0(0.165)  mIoU=59.47  box=0.111  (eval skipped)  (0s)
+Shot 59/64: loss=0.8661  w=0(0.304) l=2(0.196)  mIoU=59.47  box=0.082  (eval skipped)  (0s)
+Shot 60/64: loss=0.7272  w=0(0.494) l=11(0.004)  mIoU=58.05  box=0.094  others=88.5 | tool=27.6  (7s)
+Shot 61/64: loss=0.6365  w=3(0.348) l=0(0.152)  mIoU=58.05  box=0.127  (eval skipped)  (0s)
+Shot 62/64: loss=0.6245  w=3(0.493) l=0(0.007)  mIoU=58.05  box=0.058  (eval skipped)  (0s)
+Shot 63/64: loss=0.7265  w=0(1.000) l=2(0.000)  mIoU=58.05  box=0.076  (eval skipped)  (0s)
+Shot 64/64: loss=0.7416  w=6(0.376) l=2(0.124)  mIoU=57.35  box=0.404  others=87.3 | tool=27.4  (7s)
+
+======================================================================
+  Baseline: 62.33 → Peak: 62.66@shot20 → Final: 57.35 (Δ=-4.98)
+  Results: output/0425_san_lr_sweep/lr_5e-4/kvasir_instrument/san_v11_shots64_q0.95_lr0.0005_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

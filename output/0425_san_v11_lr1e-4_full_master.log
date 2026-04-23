@@ -1,0 +1,45 @@
+[2026-04-22 20:42:12] ================================================================
+[2026-04-22 20:42:12]   Full 21-ds SAN v11 at LR=1e-4 (optimal from 0425 sweep)
+[2026-04-22 20:42:12]   Reusing 8 runs from Phase 1; running 13 new.
+[2026-04-22 20:42:12] ================================================================
+[2026-04-22 20:42:12]   linked: pst900 (from Phase 1)
+[2026-04-22 20:42:12]   linked: paxray_bones (from Phase 1)
+[2026-04-22 20:42:12]   linked: paxray_lungs (from Phase 1)
+[2026-04-22 20:42:12]   linked: paxray_mediastinum (from Phase 1)
+[2026-04-22 20:42:12]   linked: kvasir_instrument (from Phase 1)
+[2026-04-22 20:42:12]   linked: cub_200 (from Phase 1)
+[2026-04-22 20:42:12]   linked: deepcrack (from Phase 1)
+[2026-04-22 20:42:12]   linked: atlantis (from Phase 1)
+[2026-04-22 20:42:12] GPU0 START foodseg  nshots=64
+[2026-04-22 20:42:12] GPU1 START bdd100k  nshots=64
+[2026-04-22 20:47:34] GPU1 DONE  bdd100k  rc=0
+[2026-04-22 20:47:34] GPU1 START suim  nshots=64
+[2026-04-22 20:49:28] GPU1 DONE  suim  rc=0
+[2026-04-22 20:49:28] GPU1 START floodnet  nshots=64
+[2026-04-22 20:53:01] GPU0 DONE  foodseg  rc=0
+[2026-04-22 20:53:01] GPU0 START isaid  nshots=64
+[2026-04-22 20:53:25] GPU1 DONE  floodnet  rc=0
+[2026-04-22 20:53:25] GPU1 START zerowaste  nshots=64
+[2026-04-22 20:57:52] GPU0 DONE  isaid  rc=0
+[2026-04-22 20:57:52] GPU0 START mhp_v1  nshots=64
+[2026-04-22 21:02:00] GPU1 DONE  zerowaste  rc=0
+[2026-04-22 21:02:00] GPU1 START worldfloods  nshots=64
+[2026-04-22 21:02:14] GPU0 DONE  mhp_v1  rc=0
+[2026-04-22 21:02:14] GPU0 START uavid  nshots=64
+[2026-04-22 21:05:52] GPU1 DONE  worldfloods  rc=0
+[2026-04-22 21:05:52] GPU1 START chase_db1  nshots=8
+[2026-04-22 21:06:11] GPU1 DONE  chase_db1  rc=0
+[2026-04-22 21:06:11] GPU1 queue empty
+[2026-04-22 21:06:38] GPU0 DONE  uavid  rc=0
+[2026-04-22 21:06:38] GPU0 START corrosion_cs  nshots=64
+[2026-04-22 21:09:26] GPU0 DONE  corrosion_cs  rc=0
+[2026-04-22 21:09:26] GPU0 START cwfid  nshots=32
+[2026-04-22 21:10:10] GPU0 DONE  cwfid  rc=0
+[2026-04-22 21:10:10] GPU0 START paxray_diaphragm  nshots=64
+[2026-04-22 21:12:25] GPU0 DONE  paxray_diaphragm  rc=0
+[2026-04-22 21:12:25] GPU0 queue empty
+[2026-04-22 21:12:25] GPU0 rc=0
+[2026-04-22 21:12:25] GPU1 rc=0
+[2026-04-22 21:12:25] ================================================================
+[2026-04-22 21:12:25]   DONE — 21 datasets available at output/0425_san_v11_lr1e-4_full/<ds>/
+[2026-04-22 21:12:25] ================================================================

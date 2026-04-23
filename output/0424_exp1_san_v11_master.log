@@ -1,0 +1,52 @@
+[2026-04-22 15:41:27] ================================================================
+[2026-04-22 15:41:27]   Exp 1 on SAN: v11 L canonical (ViLD K=14) × 21 MESS datasets
+[2026-04-22 15:41:27] ================================================================
+[2026-04-22 15:41:27] GPU0 START cub_200  nshots=64
+[2026-04-22 15:41:27] GPU1 START foodseg  nshots=64
+[2026-04-22 15:51:04] GPU0 DONE  cub_200  rc=0
+[2026-04-22 15:51:04] GPU0 START atlantis  nshots=64
+[2026-04-22 15:52:23] GPU1 DONE  foodseg  rc=0
+[2026-04-22 15:52:23] GPU1 START mhp_v1  nshots=64
+[2026-04-22 15:55:13] GPU0 DONE  atlantis  rc=0
+[2026-04-22 15:55:13] GPU0 START isaid  nshots=64
+[2026-04-22 15:56:49] GPU1 DONE  mhp_v1  rc=0
+[2026-04-22 15:56:49] GPU1 START bdd100k  nshots=64
+[2026-04-22 16:00:09] GPU0 DONE  isaid  rc=0
+[2026-04-22 16:00:09] GPU0 START uavid  nshots=64
+[2026-04-22 16:02:10] GPU1 DONE  bdd100k  rc=0
+[2026-04-22 16:02:10] GPU1 START suim  nshots=64
+[2026-04-22 16:04:06] GPU1 DONE  suim  rc=0
+[2026-04-22 16:04:06] GPU1 START floodnet  nshots=64
+[2026-04-22 16:04:35] GPU0 DONE  uavid  rc=0
+[2026-04-22 16:04:35] GPU0 START corrosion_cs  nshots=64
+[2026-04-22 16:07:31] GPU0 DONE  corrosion_cs  rc=0
+[2026-04-22 16:07:31] GPU0 START zerowaste  nshots=64
+[2026-04-22 16:08:06] GPU1 DONE  floodnet  rc=0
+[2026-04-22 16:08:06] GPU1 START pst900  nshots=64
+[2026-04-22 16:15:08] GPU1 DONE  pst900  rc=0
+[2026-04-22 16:15:08] GPU1 START worldfloods  nshots=64
+[2026-04-22 16:16:11] GPU0 DONE  zerowaste  rc=0
+[2026-04-22 16:16:11] GPU0 START deepcrack  nshots=64
+[2026-04-22 16:19:04] GPU1 DONE  worldfloods  rc=0
+[2026-04-22 16:19:04] GPU1 START paxray_diaphragm  nshots=64
+[2026-04-22 16:19:19] GPU0 DONE  deepcrack  rc=0
+[2026-04-22 16:19:20] GPU0 START paxray_bones  nshots=64
+[2026-04-22 16:21:23] GPU1 DONE  paxray_diaphragm  rc=0
+[2026-04-22 16:21:23] GPU1 START paxray_lungs  nshots=64
+[2026-04-22 16:21:40] GPU0 DONE  paxray_bones  rc=0
+[2026-04-22 16:21:40] GPU0 START paxray_mediastinum  nshots=64
+[2026-04-22 16:23:42] GPU1 DONE  paxray_lungs  rc=0
+[2026-04-22 16:23:42] GPU1 START kvasir_instrument  nshots=64
+[2026-04-22 16:23:59] GPU0 DONE  paxray_mediastinum  rc=0
+[2026-04-22 16:23:59] GPU0 START cwfid  nshots=32
+[2026-04-22 16:24:46] GPU0 DONE  cwfid  rc=0
+[2026-04-22 16:24:46] GPU0 QUEUE EMPTY
+[2026-04-22 16:24:46] GPU0 rc=0
+[2026-04-22 16:26:13] GPU1 DONE  kvasir_instrument  rc=0
+[2026-04-22 16:26:13] GPU1 START chase_db1  nshots=8
+[2026-04-22 16:26:32] GPU1 DONE  chase_db1  rc=0
+[2026-04-22 16:26:32] GPU1 QUEUE EMPTY
+[2026-04-22 16:26:32] GPU1 rc=0
+[2026-04-22 16:26:32] ================================================================
+[2026-04-22 16:26:32]   ALL DONE — see output/0424_exp1_san_v11/<ds>/san_v11_*.json
+[2026-04-22 16:26:32] ================================================================

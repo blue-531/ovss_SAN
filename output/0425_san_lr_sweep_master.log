@@ -1,0 +1,150 @@
+[2026-04-22 16:50:05] ================================================================
+[2026-04-22 16:50:05]   Phase 1: LR sweep (4 LRs × 8 datasets × seed 42)
+[2026-04-22 16:50:05] ================================================================
+[2026-04-22 16:50:05] GPU1 START 1e-3/paxray_bones seed=42
+[2026-04-22 16:50:05] GPU0 START 1e-3/pst900 seed=42
+[2026-04-22 16:52:29] GPU1 DONE  1e-3/paxray_bones seed=42 rc=0
+[2026-04-22 16:52:29] GPU1 START 1e-3/paxray_mediastinum seed=42
+[2026-04-22 16:54:52] GPU1 DONE  1e-3/paxray_mediastinum seed=42 rc=0
+[2026-04-22 16:54:52] GPU1 START 1e-3/cub_200 seed=42
+[2026-04-22 16:57:10] GPU0 DONE  1e-3/pst900 seed=42 rc=0
+[2026-04-22 16:57:10] GPU0 START 1e-3/paxray_lungs seed=42
+[2026-04-22 16:59:29] GPU0 DONE  1e-3/paxray_lungs seed=42 rc=0
+[2026-04-22 16:59:29] GPU0 START 1e-3/kvasir_instrument seed=42
+[2026-04-22 17:02:00] GPU0 DONE  1e-3/kvasir_instrument seed=42 rc=0
+[2026-04-22 17:02:00] GPU0 START 1e-3/deepcrack seed=42
+[2026-04-22 17:04:29] GPU1 DONE  1e-3/cub_200 seed=42 rc=0
+[2026-04-22 17:04:29] GPU1 START 1e-3/atlantis seed=42
+[2026-04-22 17:05:06] GPU0 DONE  1e-3/deepcrack seed=42 rc=0
+[2026-04-22 17:05:06] GPU0 START 3e-4/pst900 seed=42
+[2026-04-22 17:08:40] GPU1 DONE  1e-3/atlantis seed=42 rc=0
+[2026-04-22 17:08:40] GPU1 START 3e-4/paxray_bones seed=42
+[2026-04-22 17:11:02] GPU1 DONE  3e-4/paxray_bones seed=42 rc=0
+[2026-04-22 17:11:02] GPU1 START 3e-4/paxray_mediastinum seed=42
+[2026-04-22 17:12:09] GPU0 DONE  3e-4/pst900 seed=42 rc=0
+[2026-04-22 17:12:09] GPU0 START 3e-4/paxray_lungs seed=42
+[2026-04-22 17:13:20] GPU1 DONE  3e-4/paxray_mediastinum seed=42 rc=0
+[2026-04-22 17:13:20] GPU1 START 3e-4/cub_200 seed=42
+[2026-04-22 17:14:27] GPU0 DONE  3e-4/paxray_lungs seed=42 rc=0
+[2026-04-22 17:14:27] GPU0 START 3e-4/kvasir_instrument seed=42
+[2026-04-22 17:16:59] GPU0 DONE  3e-4/kvasir_instrument seed=42 rc=0
+[2026-04-22 17:16:59] GPU0 START 3e-4/deepcrack seed=42
+[2026-04-22 17:20:06] GPU0 DONE  3e-4/deepcrack seed=42 rc=0
+[2026-04-22 17:20:06] GPU0 START 1e-4/pst900 seed=42
+[2026-04-22 17:22:51] GPU1 DONE  3e-4/cub_200 seed=42 rc=0
+[2026-04-22 17:22:51] GPU1 START 3e-4/atlantis seed=42
+[2026-04-22 17:27:00] GPU1 DONE  3e-4/atlantis seed=42 rc=0
+[2026-04-22 17:27:00] GPU1 START 1e-4/paxray_bones seed=42
+[2026-04-22 17:27:11] GPU0 DONE  1e-4/pst900 seed=42 rc=0
+[2026-04-22 17:27:11] GPU0 START 1e-4/paxray_lungs seed=42
+[2026-04-22 17:29:21] GPU1 DONE  1e-4/paxray_bones seed=42 rc=0
+[2026-04-22 17:29:21] GPU1 START 1e-4/paxray_mediastinum seed=42
+[2026-04-22 17:29:30] GPU0 DONE  1e-4/paxray_lungs seed=42 rc=0
+[2026-04-22 17:29:30] GPU0 START 1e-4/kvasir_instrument seed=42
+[2026-04-22 17:31:41] GPU1 DONE  1e-4/paxray_mediastinum seed=42 rc=0
+[2026-04-22 17:31:41] GPU1 START 1e-4/cub_200 seed=42
+[2026-04-22 17:32:06] GPU0 DONE  1e-4/kvasir_instrument seed=42 rc=0
+[2026-04-22 17:32:06] GPU0 START 1e-4/deepcrack seed=42
+[2026-04-22 17:35:16] GPU0 DONE  1e-4/deepcrack seed=42 rc=0
+[2026-04-22 17:35:16] GPU0 START 5e-5/pst900 seed=42
+[2026-04-22 17:41:19] GPU1 DONE  1e-4/cub_200 seed=42 rc=0
+[2026-04-22 17:41:19] GPU1 START 1e-4/atlantis seed=42
+[2026-04-22 17:42:17] GPU0 DONE  5e-5/pst900 seed=42 rc=0
+[2026-04-22 17:42:17] GPU0 START 5e-5/paxray_lungs seed=42
+[2026-04-22 17:44:37] GPU0 DONE  5e-5/paxray_lungs seed=42 rc=0
+[2026-04-22 17:44:37] GPU0 START 5e-5/kvasir_instrument seed=42
+[2026-04-22 17:45:31] GPU1 DONE  1e-4/atlantis seed=42 rc=0
+[2026-04-22 17:45:32] GPU1 START 5e-5/paxray_bones seed=42
+[2026-04-22 17:47:11] GPU0 DONE  5e-5/kvasir_instrument seed=42 rc=0
+[2026-04-22 17:47:11] GPU0 START 5e-5/deepcrack seed=42
+[2026-04-22 17:47:54] GPU1 DONE  5e-5/paxray_bones seed=42 rc=0
+[2026-04-22 17:47:54] GPU1 START 5e-5/paxray_mediastinum seed=42
+[2026-04-22 17:50:19] GPU1 DONE  5e-5/paxray_mediastinum seed=42 rc=0
+[2026-04-22 17:50:19] GPU1 START 5e-5/cub_200 seed=42
+[2026-04-22 17:50:19] GPU0 DONE  5e-5/deepcrack seed=42 rc=0
+[2026-04-22 17:50:19] GPU0 queue output/0425_san_lr_sweep/queue_p1.tsv.g0 empty
+[2026-04-22 17:50:19] Phase 1 GPU0 rc=0
+[2026-04-22 17:59:34] GPU1 DONE  5e-5/cub_200 seed=42 rc=0
+[2026-04-22 17:59:34] GPU1 START 5e-5/atlantis seed=42
+[2026-04-22 18:03:39] GPU1 DONE  5e-5/atlantis seed=42 rc=0
+[2026-04-22 18:03:39] GPU1 queue output/0425_san_lr_sweep/queue_p1.tsv.g1 empty
+[2026-04-22 18:03:39] Phase 1 GPU1 rc=0
+[2026-04-22 18:03:39] Analyzing Phase 1 and picking optimal LR...
+
+==============================================================================
+      LR |   N |   mΔfinal |    mΔpeak |  catastr |  regr
+------------------------------------------------------------------------------
+    1e-3 |   8 |     -0.65 |    +12.72 |        4 |     4
+    3e-4 |   8 |     +8.09 |    +11.03 |        1 |     2
+    1e-4 |   8 |     +5.69 |     +5.71 |        0 |     1
+    5e-5 |   8 |     +2.17 |     +2.17 |        0 |     1
+------------------------------------------------------------------------------
+
+OPTIMAL LR: 1e-4
+
+Per-dataset ΔFinal at LR=1e-4:
+  atlantis               base= 38.96  peak= 38.96  final= 38.95  Δfinal= -0.01 regr
+  cub_200                base=  8.71  peak=  8.97  final=  8.97  Δfinal= +0.26
+  deepcrack              base= 19.60  peak= 34.84  final= 34.84  Δfinal=+15.24
+  kvasir_instrument      base= 62.33  peak= 62.55  final= 62.55  Δfinal= +0.22
+  paxray_bones           base= 41.79  peak= 49.56  final= 49.40  Δfinal= +7.61
+  paxray_lungs           base= 24.83  peak= 34.16  final= 34.16  Δfinal= +9.33
+  paxray_mediastinum     base= 22.71  peak= 30.84  final= 30.84  Δfinal= +8.13
+  pst900                 base= 53.63  peak= 58.40  final= 58.40  Δfinal= +4.77
+
+Wrote: /tmp/san_optimal_lr.txt
+
+[2026-04-22 18:03:41] OPTIMAL LR: 1e-4
+[2026-04-22 18:03:41] ================================================================
+[2026-04-22 18:03:41]   Phase 2: full-val re-evaluation at LR=1e-4
+[2026-04-22 18:03:41] ================================================================
+[2026-04-22 18:03:41] GPU0 START 1e-4/atlantis seed=42 (full-val)
+[2026-04-22 18:03:41] GPU1 START 1e-4/cub_200 seed=42 (full-val)
+[2026-04-22 18:26:00] GPU0 DONE  1e-4/atlantis seed=42 rc=0
+[2026-04-22 18:26:00] GPU0 queue output/0425_san_lr_sweep/queue_p2.tsv.g0 empty
+[2026-04-22 18:26:00] Phase 2 GPU0 rc=0
+[2026-04-22 20:03:00] GPU1 DONE  1e-4/cub_200 seed=42 rc=0
+[2026-04-22 20:03:00] GPU1 queue output/0425_san_lr_sweep/queue_p2.tsv.g1 empty
+[2026-04-22 20:03:00] Phase 2 GPU1 rc=0
+[2026-04-22 20:03:00] ================================================================
+[2026-04-22 20:03:00]   Phase 3: seed variance at LR=1e-4  (seeds 43, 44)
+[2026-04-22 20:03:00] ================================================================
+[2026-04-22 20:03:00] GPU1 START 1e-4/paxray_bones seed=43
+[2026-04-22 20:03:00] GPU0 START 1e-4/pst900 seed=43
+[2026-04-22 20:05:19] GPU1 DONE  1e-4/paxray_bones seed=43 rc=0
+[2026-04-22 20:05:19] GPU1 START 1e-4/paxray_mediastinum seed=43
+[2026-04-22 20:07:35] GPU1 DONE  1e-4/paxray_mediastinum seed=43 rc=0
+[2026-04-22 20:07:35] GPU1 START 1e-4/cub_200 seed=43
+[2026-04-22 20:09:59] GPU0 DONE  1e-4/pst900 seed=43 rc=0
+[2026-04-22 20:09:59] GPU0 START 1e-4/paxray_lungs seed=43
+[2026-04-22 20:12:16] GPU0 DONE  1e-4/paxray_lungs seed=43 rc=0
+[2026-04-22 20:12:16] GPU0 START 1e-4/kvasir_instrument seed=43
+[2026-04-22 20:14:45] GPU0 DONE  1e-4/kvasir_instrument seed=43 rc=0
+[2026-04-22 20:14:45] GPU0 START 1e-4/deepcrack seed=43
+[2026-04-22 20:17:06] GPU1 DONE  1e-4/cub_200 seed=43 rc=0
+[2026-04-22 20:17:06] GPU1 START 1e-4/atlantis seed=43
+[2026-04-22 20:17:49] GPU0 DONE  1e-4/deepcrack seed=43 rc=0
+[2026-04-22 20:17:49] GPU0 START 1e-4/pst900 seed=44
+[2026-04-22 20:21:10] GPU1 DONE  1e-4/atlantis seed=43 rc=0
+[2026-04-22 20:21:10] GPU1 START 1e-4/paxray_bones seed=44
+[2026-04-22 20:23:29] GPU1 DONE  1e-4/paxray_bones seed=44 rc=0
+[2026-04-22 20:23:29] GPU1 START 1e-4/paxray_mediastinum seed=44
+[2026-04-22 20:24:49] GPU0 DONE  1e-4/pst900 seed=44 rc=0
+[2026-04-22 20:24:49] GPU0 START 1e-4/paxray_lungs seed=44
+[2026-04-22 20:25:45] GPU1 DONE  1e-4/paxray_mediastinum seed=44 rc=0
+[2026-04-22 20:25:45] GPU1 START 1e-4/cub_200 seed=44
+[2026-04-22 20:27:05] GPU0 DONE  1e-4/paxray_lungs seed=44 rc=0
+[2026-04-22 20:27:05] GPU0 START 1e-4/kvasir_instrument seed=44
+[2026-04-22 20:29:34] GPU0 DONE  1e-4/kvasir_instrument seed=44 rc=0
+[2026-04-22 20:29:34] GPU0 START 1e-4/deepcrack seed=44
+[2026-04-22 20:32:39] GPU0 DONE  1e-4/deepcrack seed=44 rc=0
+[2026-04-22 20:32:39] GPU0 queue output/0425_san_lr_sweep/queue_p3.tsv.g0 empty
+[2026-04-22 20:32:39] Phase 3 GPU0 rc=0
+[2026-04-22 20:35:10] GPU1 DONE  1e-4/cub_200 seed=44 rc=0
+[2026-04-22 20:35:10] GPU1 START 1e-4/atlantis seed=44
+[2026-04-22 20:39:10] GPU1 DONE  1e-4/atlantis seed=44 rc=0
+[2026-04-22 20:39:10] GPU1 queue output/0425_san_lr_sweep/queue_p3.tsv.g1 empty
+[2026-04-22 20:39:10] Phase 3 GPU1 rc=0
+[2026-04-22 20:39:10] ================================================================
+[2026-04-22 20:39:10]   ALL PHASES DONE
+[2026-04-22 20:39:10] ================================================================

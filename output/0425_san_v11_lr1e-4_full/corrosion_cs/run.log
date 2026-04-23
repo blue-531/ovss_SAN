@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: corrosion_cs  (C=4)
+Train pool: 396, Val: 44
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 5, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 8.15  (others=13.6 | steel with fair corrosion=11.9 | steel with poor corrosion=7.1 | steel with severe corrosion=0.0)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.6931  w=0(0.303) l=11(0.057)  mIoU=8.15  box=0.194  (eval skipped)  (1s)
+Shot 2/64: loss=0.7019  w=0(0.569) l=3(0.027)  mIoU=8.15  box=0.061  (eval skipped)  (0s)
+Shot 3/64: loss=0.7515  w=1(0.274) l=0(0.039)  mIoU=8.15  box=0.098  (eval skipped)  (0s)
+Shot 4/64: loss=0.6930  w=0(0.563) l=2(0.000)  mIoU=8.15  box=0.078  others=13.6 | steel with fair corrosion=11.9 | steel with poor corrosion=7.1 | steel with severe corrosion=0.0  (6s)
+Shot 5/64: loss=0.7527  w=0(0.463) l=12(0.000)  mIoU=8.15  box=0.133  (eval skipped)  (0s)
+Shot 6/64: loss=0.6928  w=0(1.000) l=2(0.000)  mIoU=8.15  box=0.065  (eval skipped)  (0s)
+Shot 7/64: loss=0.6926  w=0(0.304) l=2(0.019)  mIoU=8.15  box=0.049  (eval skipped)  (0s)
+Shot 8/64: loss=0.6924  w=0(0.489) l=13(0.042)  mIoU=8.17  box=0.161  others=13.7 | steel with fair corrosion=11.9 | steel with poor corrosion=7.1 | steel with severe corrosion=0.0  (8s)
+Shot 9/64: loss=0.6931  w=0(0.000) l=2(0.000)  mIoU=8.17  box=0.176  (eval skipped)  (5s)
+Shot 10/64: loss=0.7297  w=1(0.735) l=2(0.000)  mIoU=8.17  box=0.086  (eval skipped)  (1s)
+Shot 11/64: loss=0.6919  w=0(0.332) l=2(0.000)  mIoU=8.17  box=0.082  (eval skipped)  (1s)
+Shot 12/64: loss=0.7160  w=0(0.181) l=6(0.000)  mIoU=8.20  box=0.233  others=13.8 | steel with fair corrosion=11.9 | steel with poor corrosion=7.1 | steel with severe corrosion=0.0  (6s)
+Shot 13/64: loss=0.6915  w=1(0.161) l=0(0.000)  mIoU=8.20  box=0.055  (eval skipped)  (0s)
+Shot 14/64: loss=0.7207  w=6(0.169) l=2(0.015)  mIoU=8.20  box=0.068  (eval skipped)  (4s)
+Shot 15/64: SKIP[box_small_0.0186]  mIoU=8.20  (0s)
+Shot 16/64: loss=0.6904  w=0(1.000) l=2(0.000)  mIoU=8.24  box=0.033  others=13.9 | steel with fair corrosion=11.9 | steel with poor corrosion=7.1 | steel with severe corrosion=0.0  (7s)
+Shot 17/64: loss=0.6901  w=0(0.454) l=12(0.000)  mIoU=8.24  box=0.068  (eval skipped)  (4s)
+Shot 18/64: loss=0.7307  w=0(0.211) l=2(0.000)  mIoU=8.24  box=0.133  (eval skipped)  (1s)
+Shot 19/64: loss=0.6906  w=0(0.230) l=2(0.130)  mIoU=8.24  box=0.154  (eval skipped)  (0s)
+Shot 20/64: loss=0.6891  w=0(0.462) l=2(0.038)  mIoU=8.30  box=0.161  others=14.1 | steel with fair corrosion=11.9 | steel with poor corrosion=7.2 | steel with severe corrosion=0.0  (6s)
+Shot 21/64: loss=0.6915  w=0(0.443) l=3(0.017)  mIoU=8.30  box=0.205  (eval skipped)  (1s)
+Shot 22/64: SKIP[tie_iou w=0(0.000) l=2(0.000)]  mIoU=8.30  (0s)
+Shot 23/64: loss=0.6883  w=0(0.139) l=2(0.007)  mIoU=8.30  box=0.090  (eval skipped)  (0s)
+Shot 24/64: SKIP[box_small_0.0190]  mIoU=8.34  (6s)
+Shot 25/64: loss=0.6939  w=3(0.187) l=0(0.080)  mIoU=8.34  box=0.151  (eval skipped)  (4s)
+Shot 26/64: loss=0.6871  w=0(0.332) l=2(0.208)  mIoU=8.34  box=0.139  (eval skipped)  (1s)
+Shot 27/64: loss=0.6871  w=0(0.273) l=2(0.003)  mIoU=8.34  box=0.089  (eval skipped)  (1s)
+Shot 28/64: loss=0.7901  w=1(0.348) l=4(0.003)  mIoU=8.47  box=0.094  others=14.7 | steel with fair corrosion=12.0 | steel with poor corrosion=7.2 | steel with severe corrosion=0.0  (6s)
+Shot 29/64: loss=0.6856  w=0(0.452) l=2(0.000)  mIoU=8.47  box=0.175  (eval skipped)  (1s)
+Shot 30/64: loss=0.6849  w=0(0.344) l=2(0.162)  mIoU=8.47  box=0.073  (eval skipped)  (0s)
+Shot 31/64: loss=0.6848  w=0(0.500) l=2(0.001)  mIoU=8.47  box=0.106  (eval skipped)  (4s)
+Shot 32/64: loss=0.7000  w=1(1.000) l=2(0.000)  mIoU=8.64  box=0.069  others=15.3 | steel with fair corrosion=12.1 | steel with poor corrosion=7.2 | steel with severe corrosion=0.0  (6s)
+Shot 33/64: loss=0.7982  w=11(0.013) l=0(0.000)  mIoU=8.64  box=0.055  (eval skipped)  (0s)
+Shot 34/64: loss=0.6808  w=0(0.033) l=2(0.000)  mIoU=8.64  box=0.027  (eval skipped)  (1s)
+Shot 35/64: loss=0.6822  w=0(0.338) l=2(0.145)  mIoU=8.64  box=0.056  (eval skipped)  (0s)
+Shot 36/64: loss=0.6794  w=1(1.000) l=2(0.000)  mIoU=8.83  box=0.049  others=15.9 | steel with fair corrosion=12.1 | steel with poor corrosion=7.3 | steel with severe corrosion=0.0  (6s)
+Shot 37/64: loss=0.7400  w=1(1.000) l=0(0.000)  mIoU=8.83  box=0.032  (eval skipped)  (1s)
+Shot 38/64: loss=0.6793  w=0(0.119) l=2(0.116)  mIoU=8.83  box=0.050  (eval skipped)  (0s)
+Shot 39/64: loss=0.6912  w=0(0.118) l=2(0.000)  mIoU=8.83  box=0.283  (eval skipped)  (1s)
+Shot 40/64: loss=0.7105  w=0(0.351) l=12(0.000)  mIoU=9.01  box=0.107  others=16.5 | steel with fair corrosion=12.2 | steel with poor corrosion=7.3 | steel with severe corrosion=0.0  (6s)
+Shot 41/64: loss=0.6807  w=1(0.696) l=2(0.000)  mIoU=9.01  box=0.078  (eval skipped)  (0s)
+Shot 42/64: SKIP[tie_iou w=0(0.000) l=2(0.000)]  mIoU=9.01  (0s)
+Shot 43/64: loss=0.6959  w=0(0.262) l=3(0.017)  mIoU=9.01  box=0.086  (eval skipped)  (0s)
+Shot 44/64: loss=0.9544  w=6(0.007) l=0(0.000)  mIoU=9.21  box=0.043  others=17.1 | steel with fair corrosion=12.4 | steel with poor corrosion=7.4 | steel with severe corrosion=0.0  (6s)
+Shot 45/64: loss=0.6712  w=0(0.099) l=2(0.089)  mIoU=9.21  box=0.118  (eval skipped)  (0s)
+Shot 46/64: loss=0.6726  w=0(0.251) l=4(0.000)  mIoU=9.21  box=0.042  (eval skipped)  (1s)
+Shot 47/64: loss=0.6713  w=0(0.477) l=2(0.000)  mIoU=9.21  box=0.118  (eval skipped)  (3s)
+Shot 48/64: loss=0.6687  w=1(1.000) l=0(0.000)  mIoU=9.70  box=0.065  others=18.6 | steel with fair corrosion=12.7 | steel with poor corrosion=7.4 | steel with severe corrosion=0.0  (6s)
+Shot 49/64: loss=0.7262  w=0(0.219) l=2(0.100)  mIoU=9.70  box=0.075  (eval skipped)  (1s)
+Shot 50/64: loss=0.7407  w=1(0.643) l=2(0.000)  mIoU=9.70  box=0.110  (eval skipped)  (0s)
+Shot 51/64: loss=0.6686  w=0(0.093) l=2(0.027)  mIoU=9.70  box=0.128  (eval skipped)  (1s)
+Shot 52/64: loss=0.6634  w=1(0.485) l=2(0.000)  mIoU=10.28  box=0.064  others=20.6 | steel with fair corrosion=13.1 | steel with poor corrosion=7.5 | steel with severe corrosion=0.0  (6s)
+Shot 53/64: loss=0.6881  w=0(0.998) l=3(0.000)  mIoU=10.28  box=0.067  (eval skipped)  (0s)
+Shot 54/64: loss=0.8217  w=0(0.015) l=3(0.005)  mIoU=10.28  box=0.059  (eval skipped)  (0s)
+Shot 55/64: SKIP[tie_iou w=0(0.000) l=6(0.000)]  mIoU=10.28  (1s)
+Shot 56/64: loss=0.8002  w=1(0.271) l=0(0.059)  mIoU=10.67  box=0.057  others=21.9 | steel with fair corrosion=13.3 | steel with poor corrosion=7.5 | steel with severe corrosion=0.0  (6s)
+Shot 57/64: loss=0.6570  w=0(0.358) l=2(0.000)  mIoU=10.67  box=0.102  (eval skipped)  (1s)
+Shot 58/64: SKIP[tie_iou w=0(0.000) l=6(0.000)]  mIoU=10.67  (0s)
+Shot 59/64: loss=0.6953  w=3(0.027) l=0(0.016)  mIoU=10.67  box=0.043  (eval skipped)  (0s)
+Shot 60/64: loss=0.6519  w=1(0.147) l=2(0.011)  mIoU=11.03  box=0.283  others=23.1 | steel with fair corrosion=13.5 | steel with poor corrosion=7.6 | steel with severe corrosion=0.0  (6s)
+Shot 61/64: loss=0.6742  w=0(0.419) l=2(0.000)  mIoU=11.03  box=0.072  (eval skipped)  (1s)
+Shot 62/64: loss=0.6461  w=0(0.993) l=4(0.000)  mIoU=11.03  box=0.070  (eval skipped)  (0s)
+Shot 63/64: loss=0.7202  w=6(0.207) l=2(0.000)  mIoU=11.03  box=0.074  (eval skipped)  (4s)
+Shot 64/64: loss=0.7243  w=4(0.108) l=0(0.063)  mIoU=11.37  box=0.105  others=24.3 | steel with fair corrosion=13.6 | steel with poor corrosion=7.6 | steel with severe corrosion=0.0  (6s)
+
+======================================================================
+  Baseline: 8.15 → Peak: 11.37@shot64 → Final: 11.37 (Δ=+3.22)
+  Results: output/0425_san_v11_lr1e-4_full/corrosion_cs/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

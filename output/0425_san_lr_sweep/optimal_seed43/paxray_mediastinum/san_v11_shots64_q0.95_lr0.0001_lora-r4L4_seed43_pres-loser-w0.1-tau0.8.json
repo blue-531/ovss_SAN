@@ -1,0 +1,1321 @@
+{
+  "args": {
+    "dataset": "paxray_mediastinum",
+    "val_dataset": "paxray_mediastinum_mess_test_sem_seg",
+    "n_shots": 64,
+    "eval_interval": 4,
+    "seed": 43,
+    "batch_size": 1,
+    "weight_decay": 0.0001,
+    "config": "configs/san_clip_vit_large_res4_coco.yaml",
+    "weights": "checkpoints/san_vit_large_14.pth",
+    "lora_rank": 4,
+    "lora_alpha": 1.0,
+    "lora_layers": 4,
+    "lora_lr": 0.0001,
+    "beta": 0.1,
+    "preserve_weight": 0.1,
+    "preserve_target": "loser",
+    "preserve_confidence": 0.8,
+    "conf_q": 0.95,
+    "box_min_area": 0.02,
+    "box_max_area": 0.5,
+    "box_pad": 4,
+    "winner_iou_threshold": 0.0,
+    "output_dir": "output/0425_san_lr_sweep/optimal_seed43/paxray_mediastinum"
+  },
+  "lora_params": 65536,
+  "lora_norm": 3.464889,
+  "baseline_miou": 22.7097,
+  "results": [
+    {
+      "shot": 0,
+      "val_miou": 22.71,
+      "per_class_iou": [
+        25.48,
+        19.94
+      ],
+      "loss": null
+    },
+    {
+      "shot": 1,
+      "val_miou": 22.71,
+      "per_class_iou": [
+        25.48,
+        19.94
+      ],
+      "loss": 0.7231,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.6461,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1292,
+      "loss_preserve": 0.2998,
+      "preserve_n_pix": 318148
+    },
+    {
+      "shot": 2,
+      "val_miou": 22.71,
+      "per_class_iou": [
+        25.48,
+        19.94
+      ],
+      "loss": 0.7465,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2363,
+      "loser_iou": 0.0499,
+      "box_area_ratio": 0.1906,
+      "loss_preserve": 0.5339,
+      "preserve_n_pix": 250183
+    },
+    {
+      "shot": 3,
+      "val_miou": 22.71,
+      "per_class_iou": [
+        25.48,
+        19.94
+      ],
+      "loss": 0.6927,
+      "winner_k": 5,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.0305,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 4,
+      "val_miou": 22.92,
+      "per_class_iou": [
+        25.82,
+        20.01
+      ],
+      "loss": 0.7381,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.5585,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1522,
+      "loss_preserve": 0.4539,
+      "preserve_n_pix": 299302
+    },
+    {
+      "shot": 5,
+      "val_miou": 22.92,
+      "per_class_iou": [
+        25.82,
+        20.01
+      ],
+      "loss": 0.699,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 0.4457,
+      "loser_iou": 0.0543,
+      "box_area_ratio": 0.3312,
+      "loss_preserve": 0.0709,
+      "preserve_n_pix": 62384
+    },
+    {
+      "shot": 6,
+      "val_miou": 22.92,
+      "per_class_iou": [
+        25.82,
+        20.01
+      ],
+      "loss": 0.7108,
+      "winner_k": 5,
+      "loser_k": 3,
+      "shown_pair": [
+        3,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1082,
+      "loss_preserve": 0.1902,
+      "preserve_n_pix": 100554
+    },
+    {
+      "shot": 7,
+      "val_miou": 22.92,
+      "per_class_iou": [
+        25.82,
+        20.01
+      ],
+      "loss": 0.6909,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.0479,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 8,
+      "val_miou": 23.2,
+      "per_class_iou": [
+        26.3,
+        20.11
+      ],
+      "loss": 0.6936,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3345,
+      "loser_iou": 0.1201,
+      "box_area_ratio": 0.3063,
+      "loss_preserve": 0.0145,
+      "preserve_n_pix": 190383
+    },
+    {
+      "shot": 9,
+      "val_miou": 23.2,
+      "per_class_iou": [
+        26.3,
+        20.11
+      ],
+      "loss": 0.8603,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3642,
+      "loser_iou": 0.0631,
+      "box_area_ratio": 0.2109,
+      "loss_preserve": 1.6845,
+      "preserve_n_pix": 216789
+    },
+    {
+      "shot": 10,
+      "val_miou": 23.2,
+      "per_class_iou": [
+        26.3,
+        20.11
+      ],
+      "loss": 0.6892,
+      "winner_k": 7,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        7
+      ],
+      "winner_iou": 0.4927,
+      "loser_iou": 0.0073,
+      "box_area_ratio": 0.035,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 11,
+      "val_miou": 23.2,
+      "per_class_iou": [
+        26.3,
+        20.11
+      ],
+      "loss": 0.7041,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.2375,
+      "loss_preserve": 0.1354,
+      "preserve_n_pix": 128203
+    },
+    {
+      "shot": 12,
+      "val_miou": 23.64,
+      "per_class_iou": [
+        27.05,
+        20.22
+      ],
+      "loss": 0.6881,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 0.4625,
+      "loser_iou": 0.0375,
+      "box_area_ratio": 0.3302,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 13,
+      "val_miou": 23.64,
+      "per_class_iou": [
+        27.05,
+        20.22
+      ],
+      "loss": 0.6866,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.2859,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 14,
+      "val_miou": 23.64,
+      "per_class_iou": [
+        27.05,
+        20.22
+      ],
+      "loss": 0.6851,
+      "winner_k": 5,
+      "loser_k": 3,
+      "shown_pair": [
+        3,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.177,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 15,
+      "val_miou": 23.64,
+      "per_class_iou": [
+        27.05,
+        20.22
+      ],
+      "loss": 0.7381,
+      "winner_k": 7,
+      "loser_k": 3,
+      "shown_pair": [
+        3,
+        7
+      ],
+      "winner_iou": 0.5767,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1279,
+      "loss_preserve": 0.5047,
+      "preserve_n_pix": 156711
+    },
+    {
+      "shot": 16,
+      "val_miou": 24.01,
+      "per_class_iou": [
+        27.74,
+        20.28
+      ],
+      "loss": 0.6993,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1344,
+      "loss_preserve": 0.1466,
+      "preserve_n_pix": 223174
+    },
+    {
+      "shot": 17,
+      "val_miou": 24.01,
+      "per_class_iou": [
+        27.74,
+        20.28
+      ],
+      "loss": 0.7825,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.0667,
+      "loss_preserve": 0.9436,
+      "preserve_n_pix": 380001
+    },
+    {
+      "shot": 18,
+      "val_miou": 24.01,
+      "per_class_iou": [
+        27.74,
+        20.28
+      ],
+      "loss": 0.7991,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2572,
+      "loser_iou": 0.0414,
+      "box_area_ratio": 0.2141,
+      "loss_preserve": 1.0963,
+      "preserve_n_pix": 184461
+    },
+    {
+      "shot": 19,
+      "val_miou": 24.01,
+      "per_class_iou": [
+        27.74,
+        20.28
+      ],
+      "loss": 0.7078,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.6088,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1692,
+      "loss_preserve": 0.2043,
+      "preserve_n_pix": 288188
+    },
+    {
+      "shot": 20,
+      "val_miou": 24.47,
+      "per_class_iou": [
+        28.57,
+        20.38
+      ],
+      "loss": 0.6807,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 0.3877,
+      "loser_iou": 0.1123,
+      "box_area_ratio": 0.3125,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 21,
+      "val_miou": 24.47,
+      "per_class_iou": [
+        28.57,
+        20.38
+      ],
+      "loss": 0.6811,
+      "winner_k": 5,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        5
+      ],
+      "winner_iou": 0.4252,
+      "loser_iou": 0.0748,
+      "box_area_ratio": 0.0461,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 22,
+      "val_miou": 24.47,
+      "per_class_iou": [
+        28.57,
+        20.38
+      ],
+      "loss": 0.7369,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3174,
+      "loser_iou": 0.0805,
+      "box_area_ratio": 0.3,
+      "loss_preserve": 0.4862,
+      "preserve_n_pix": 201380
+    },
+    {
+      "shot": 23,
+      "val_miou": 24.47,
+      "per_class_iou": [
+        28.57,
+        20.38
+      ],
+      "loss": 0.6946,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1353,
+      "loss_preserve": 0.1676,
+      "preserve_n_pix": 111218
+    },
+    {
+      "shot": 24,
+      "val_miou": 25.01,
+      "per_class_iou": [
+        29.47,
+        20.54
+      ],
+      "loss": 0.7742,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.421,
+      "loser_iou": 0.1031,
+      "box_area_ratio": 0.2328,
+      "loss_preserve": 0.8553,
+      "preserve_n_pix": 173689
+    },
+    {
+      "shot": 25,
+      "val_miou": 25.01,
+      "per_class_iou": [
+        29.47,
+        20.54
+      ],
+      "loss": 0.6984,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.343,
+      "loser_iou": 0.091,
+      "box_area_ratio": 0.3078,
+      "loss_preserve": 0.1106,
+      "preserve_n_pix": 159650
+    },
+    {
+      "shot": 26,
+      "val_miou": 25.01,
+      "per_class_iou": [
+        29.47,
+        20.54
+      ],
+      "loss": 0.7099,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2825,
+      "loser_iou": 0.0413,
+      "box_area_ratio": 0.1875,
+      "loss_preserve": 0.2391,
+      "preserve_n_pix": 172469
+    },
+    {
+      "shot": 27,
+      "val_miou": 25.01,
+      "per_class_iou": [
+        29.47,
+        20.54
+      ],
+      "loss": 0.748,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.2967,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1375,
+      "loss_preserve": 0.6667,
+      "preserve_n_pix": 112300
+    },
+    {
+      "shot": 28,
+      "val_miou": 25.51,
+      "per_class_iou": [
+        30.3,
+        20.73
+      ],
+      "loss": 0.7091,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.9111,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.0558,
+      "loss_preserve": 0.3477,
+      "preserve_n_pix": 384261
+    },
+    {
+      "shot": 29,
+      "val_miou": 25.51,
+      "per_class_iou": [
+        30.3,
+        20.73
+      ],
+      "loss": 0.6828,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.2858,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1422,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 30,
+      "val_miou": 25.51,
+      "per_class_iou": [
+        30.3,
+        20.73
+      ],
+      "loss": 0.8197,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2364,
+      "loser_iou": 0.0605,
+      "box_area_ratio": 0.2484,
+      "loss_preserve": 1.3346,
+      "preserve_n_pix": 182137
+    },
+    {
+      "shot": 31,
+      "val_miou": 25.51,
+      "per_class_iou": [
+        30.3,
+        20.73
+      ],
+      "loss": 0.6735,
+      "winner_k": 5,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        5
+      ],
+      "winner_iou": 0.4102,
+      "loser_iou": 0.0898,
+      "box_area_ratio": 0.3656,
+      "loss_preserve": 0.0164,
+      "preserve_n_pix": 38578
+    },
+    {
+      "shot": 32,
+      "val_miou": 26.1,
+      "per_class_iou": [
+        31.25,
+        20.94
+      ],
+      "loss": 0.6929,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1187,
+      "loss_preserve": 0.2253,
+      "preserve_n_pix": 199755
+    },
+    {
+      "shot": 33,
+      "val_miou": 26.1,
+      "per_class_iou": [
+        31.25,
+        20.94
+      ],
+      "loss": 0.6854,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1627,
+      "loss_preserve": 0.1745,
+      "preserve_n_pix": 178395
+    },
+    {
+      "shot": 34,
+      "val_miou": 26.1,
+      "per_class_iou": [
+        31.25,
+        20.94
+      ],
+      "loss": 0.7339,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3008,
+      "loser_iou": 0.0823,
+      "box_area_ratio": 0.2562,
+      "loss_preserve": 0.5391,
+      "preserve_n_pix": 142549
+    },
+    {
+      "shot": 35,
+      "val_miou": 26.1,
+      "per_class_iou": [
+        31.25,
+        20.94
+      ],
+      "loss": 0.6658,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.0815,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 36,
+      "val_miou": 26.82,
+      "per_class_iou": [
+        32.53,
+        21.1
+      ],
+      "loss": 0.7457,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.4314,
+      "loser_iou": 0.0942,
+      "box_area_ratio": 0.2266,
+      "loss_preserve": 0.6573,
+      "preserve_n_pix": 222854
+    },
+    {
+      "shot": 37,
+      "val_miou": 26.82,
+      "per_class_iou": [
+        32.53,
+        21.1
+      ],
+      "loss": 0.7103,
+      "winner_k": 5,
+      "loser_k": 3,
+      "shown_pair": [
+        3,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1073,
+      "loss_preserve": 0.4946,
+      "preserve_n_pix": 178789
+    },
+    {
+      "shot": 38,
+      "val_miou": 26.82,
+      "per_class_iou": [
+        32.53,
+        21.1
+      ],
+      "loss": 0.715,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2723,
+      "loser_iou": 0.0278,
+      "box_area_ratio": 0.3141,
+      "loss_preserve": 0.3807,
+      "preserve_n_pix": 178050
+    },
+    {
+      "shot": 39,
+      "val_miou": 26.82,
+      "per_class_iou": [
+        32.53,
+        21.1
+      ],
+      "loss": 0.8595,
+      "winner_k": 6,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        6
+      ],
+      "winner_iou": 0.2881,
+      "loser_iou": 0.0267,
+      "box_area_ratio": 0.1781,
+      "loss_preserve": 1.7709,
+      "preserve_n_pix": 216030
+    },
+    {
+      "shot": 40,
+      "val_miou": 27.84,
+      "per_class_iou": [
+        34.31,
+        21.38
+      ],
+      "loss": 0.6506,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1448,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 41,
+      "val_miou": 27.84,
+      "per_class_iou": [
+        34.31,
+        21.38
+      ],
+      "loss": 0.7009,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3472,
+      "loser_iou": 0.0266,
+      "box_area_ratio": 0.3281,
+      "loss_preserve": 0.2809,
+      "preserve_n_pix": 193879
+    },
+    {
+      "shot": 42,
+      "val_miou": 27.84,
+      "per_class_iou": [
+        34.31,
+        21.38
+      ],
+      "loss": 0.7187,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3757,
+      "loser_iou": 0.0304,
+      "box_area_ratio": 0.1719,
+      "loss_preserve": 0.4311,
+      "preserve_n_pix": 181873
+    },
+    {
+      "shot": 43,
+      "val_miou": 27.84,
+      "per_class_iou": [
+        34.31,
+        21.38
+      ],
+      "loss": 0.6886,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.4073,
+      "loser_iou": 0.0641,
+      "box_area_ratio": 0.2391,
+      "loss_preserve": 0.1559,
+      "preserve_n_pix": 188002
+    },
+    {
+      "shot": 44,
+      "val_miou": 29.87,
+      "per_class_iou": [
+        37.65,
+        22.09
+      ],
+      "loss": 0.8865,
+      "winner_k": 6,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        6
+      ],
+      "winner_iou": 0.417,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.125,
+      "loss_preserve": 2.0509,
+      "preserve_n_pix": 264709
+    },
+    {
+      "shot": 45,
+      "val_miou": 29.87,
+      "per_class_iou": [
+        37.65,
+        22.09
+      ],
+      "loss": 0.6858,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.3202,
+      "loser_iou": 0.075,
+      "box_area_ratio": 0.2188,
+      "loss_preserve": 0.1148,
+      "preserve_n_pix": 254099
+    },
+    {
+      "shot": 46,
+      "val_miou": 29.87,
+      "per_class_iou": [
+        37.65,
+        22.09
+      ],
+      "loss": 0.7153,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.356,
+      "loser_iou": 0.0711,
+      "box_area_ratio": 0.2062,
+      "loss_preserve": 0.6948,
+      "preserve_n_pix": 8
+    },
+    {
+      "shot": 47,
+      "val_miou": 29.87,
+      "per_class_iou": [
+        37.65,
+        22.09
+      ],
+      "loss": 0.7124,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2783,
+      "loser_iou": 0.0635,
+      "box_area_ratio": 0.3,
+      "loss_preserve": 0.4182,
+      "preserve_n_pix": 152859
+    },
+    {
+      "shot": 48,
+      "val_miou": 31.65,
+      "per_class_iou": [
+        40.75,
+        22.56
+      ],
+      "loss": 0.7461,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.2641,
+      "loser_iou": 0.0358,
+      "box_area_ratio": 0.1656,
+      "loss_preserve": 0.7669,
+      "preserve_n_pix": 212007
+    },
+    {
+      "shot": 49,
+      "val_miou": 31.65,
+      "per_class_iou": [
+        40.75,
+        22.56
+      ],
+      "loss": 0.7082,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2679,
+      "loser_iou": 0.063,
+      "box_area_ratio": 0.2672,
+      "loss_preserve": 0.4383,
+      "preserve_n_pix": 198787
+    },
+    {
+      "shot": 50,
+      "val_miou": 31.65,
+      "per_class_iou": [
+        40.75,
+        22.56
+      ],
+      "loss": 0.6728,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.1873,
+      "loser_iou": 0.0066,
+      "box_area_ratio": 0.2062,
+      "loss_preserve": 0.0268,
+      "preserve_n_pix": 243897
+    },
+    {
+      "shot": 51,
+      "val_miou": 31.65,
+      "per_class_iou": [
+        40.75,
+        22.56
+      ],
+      "loss": 0.6562,
+      "winner_k": 5,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        5
+      ],
+      "winner_iou": 0.4504,
+      "loser_iou": 0.0496,
+      "box_area_ratio": 0.2495,
+      "loss_preserve": 0.1452,
+      "preserve_n_pix": 101054
+    },
+    {
+      "shot": 52,
+      "val_miou": 33.15,
+      "per_class_iou": [
+        43.68,
+        22.62
+      ],
+      "loss": 0.6919,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1156,
+      "loss_preserve": 0.8539,
+      "preserve_n_pix": 136178
+    },
+    {
+      "shot": 53,
+      "val_miou": 33.15,
+      "per_class_iou": [
+        43.68,
+        22.62
+      ],
+      "loss": 0.6116,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1313,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 54,
+      "val_miou": 33.15,
+      "per_class_iou": [
+        43.68,
+        22.62
+      ],
+      "loss": 0.704,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2976,
+      "loser_iou": 0.0582,
+      "box_area_ratio": 0.2797,
+      "loss_preserve": 0.4434,
+      "preserve_n_pix": 184531
+    },
+    {
+      "shot": 55,
+      "val_miou": 33.15,
+      "per_class_iou": [
+        43.68,
+        22.62
+      ],
+      "loss": 0.713,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.2729,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.2141,
+      "loss_preserve": 0.8195,
+      "preserve_n_pix": 284152
+    },
+    {
+      "shot": 56,
+      "val_miou": 34.69,
+      "per_class_iou": [
+        46.43,
+        22.94
+      ],
+      "loss": 0.6885,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 0.6901,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.093,
+      "loss_preserve": 0.644,
+      "preserve_n_pix": 341434
+    },
+    {
+      "shot": 57,
+      "val_miou": 34.69,
+      "per_class_iou": [
+        46.43,
+        22.94
+      ],
+      "loss": 0.7131,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2155,
+      "loser_iou": 0.0062,
+      "box_area_ratio": 0.1828,
+      "loss_preserve": 0.5872,
+      "preserve_n_pix": 203205
+    },
+    {
+      "shot": 58,
+      "val_miou": 34.69,
+      "per_class_iou": [
+        46.43,
+        22.94
+      ],
+      "loss": 0.6115,
+      "winner_k": 5,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        5
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1187,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 59,
+      "val_miou": 34.69,
+      "per_class_iou": [
+        46.43,
+        22.94
+      ],
+      "loss": 0.7043,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.1973,
+      "loser_iou": 0.0268,
+      "box_area_ratio": 0.3719,
+      "loss_preserve": 0.381,
+      "preserve_n_pix": 175405
+    },
+    {
+      "shot": 60,
+      "val_miou": 35.98,
+      "per_class_iou": [
+        48.72,
+        23.23
+      ],
+      "loss": 0.7079,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2751,
+      "loser_iou": 0.0567,
+      "box_area_ratio": 0.2125,
+      "loss_preserve": 0.4974,
+      "preserve_n_pix": 206041
+    },
+    {
+      "shot": 61,
+      "val_miou": 35.98,
+      "per_class_iou": [
+        48.72,
+        23.23
+      ],
+      "loss": 0.7118,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.335,
+      "loser_iou": 0.0862,
+      "box_area_ratio": 0.2656,
+      "loss_preserve": 0.585,
+      "preserve_n_pix": 172971
+    },
+    {
+      "shot": 62,
+      "val_miou": 35.98,
+      "per_class_iou": [
+        48.72,
+        23.23
+      ],
+      "loss": 0.7245,
+      "winner_k": 6,
+      "loser_k": 0,
+      "shown_pair": [
+        0,
+        6
+      ],
+      "winner_iou": 0.3232,
+      "loser_iou": 0.0689,
+      "box_area_ratio": 0.2328,
+      "loss_preserve": 0.4401,
+      "preserve_n_pix": 192131
+    },
+    {
+      "shot": 63,
+      "val_miou": 35.98,
+      "per_class_iou": [
+        48.72,
+        23.23
+      ],
+      "loss": 0.636,
+      "winner_k": 7,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        7
+      ],
+      "winner_iou": 1.0,
+      "loser_iou": 0.0,
+      "box_area_ratio": 0.1125,
+      "loss_preserve": 0.6032,
+      "preserve_n_pix": 199808
+    },
+    {
+      "shot": 64,
+      "val_miou": 36.64,
+      "per_class_iou": [
+        49.82,
+        23.46
+      ],
+      "loss": 0.7058,
+      "winner_k": 6,
+      "loser_k": 2,
+      "shown_pair": [
+        2,
+        6
+      ],
+      "winner_iou": 0.2482,
+      "loser_iou": 0.0437,
+      "box_area_ratio": 0.2125,
+      "loss_preserve": 0.5612,
+      "preserve_n_pix": 177659
+    }
+  ]
+}

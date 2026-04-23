@@ -1,0 +1,60 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: cwfid  (C=3)
+Train pool: 39, Val: 21
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 4, 768]
+Support: 32 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 1.43  (ground=0.0 | crop seedling=4.3 | weed=0.0)
+
+======================================================================
+  SAN-v11 D-DPO: 32 shots, β=0.1, lr=0.001
+======================================================================
+Shot 1/32: loss=0.7223  w=6(0.163) l=0(0.009)  mIoU=1.43  box=0.080  (eval skipped)  (1s)
+Shot 2/32: loss=0.6916  w=0(0.392) l=2(0.000)  mIoU=1.43  box=0.097  (eval skipped)  (0s)
+Shot 3/32: loss=0.6893  w=0(0.279) l=2(0.097)  mIoU=1.43  box=0.023  (eval skipped)  (0s)
+Shot 4/32: loss=0.6779  w=6(0.129) l=1(0.000)  mIoU=3.38  box=0.093  ground=5.6 | crop seedling=4.4 | weed=0.2  (2s)
+Shot 5/32: loss=0.6754  w=0(0.365) l=2(0.249)  mIoU=3.38  box=0.084  (eval skipped)  (0s)
+Shot 6/32: loss=0.6827  w=6(0.188) l=1(0.052)  mIoU=3.38  box=0.160  (eval skipped)  (0s)
+Shot 7/32: loss=0.6532  w=0(0.317) l=2(0.000)  mIoU=3.38  box=0.123  (eval skipped)  (0s)
+Shot 8/32: loss=0.7986  w=0(0.148) l=6(0.034)  mIoU=8.27  box=0.059  ground=10.6 | crop seedling=4.3 | weed=9.9  (2s)
+Shot 9/32: loss=0.6402  w=0(0.396) l=2(0.038)  mIoU=8.27  box=0.140  (eval skipped)  (0s)
+Shot 10/32: loss=0.8498  w=2(0.296) l=0(0.069)  mIoU=8.27  box=0.024  (eval skipped)  (0s)
+Shot 11/32: loss=0.8116  w=0(0.207) l=6(0.093)  mIoU=8.27  box=0.144  (eval skipped)  (0s)
+Shot 12/32: loss=0.8112  w=0(0.109) l=6(0.019)  mIoU=17.52  box=0.044  ground=28.5 | crop seedling=4.5 | weed=19.6  (2s)
+Shot 13/32: loss=0.6054  w=0(0.359) l=2(0.000)  mIoU=17.52  box=0.062  (eval skipped)  (0s)
+Shot 14/32: loss=0.8139  w=2(0.299) l=0(0.202)  mIoU=17.52  box=0.038  (eval skipped)  (0s)
+Shot 15/32: loss=0.6050  w=0(0.371) l=2(0.031)  mIoU=17.52  box=0.126  (eval skipped)  (0s)
+Shot 16/32: loss=0.8005  w=6(1.000) l=0(0.000)  mIoU=20.03  box=0.022  ground=29.1 | crop seedling=4.1 | weed=26.9  (2s)
+Shot 17/32: loss=0.8037  w=0(0.211) l=6(0.072)  mIoU=20.03  box=0.078  (eval skipped)  (0s)
+Shot 18/32: loss=0.5820  w=0(0.330) l=2(0.076)  mIoU=20.03  box=0.072  (eval skipped)  (0s)
+Shot 19/32: loss=0.7233  w=6(0.287) l=0(0.050)  mIoU=20.03  box=0.043  (eval skipped)  (0s)
+Shot 20/32: loss=0.8340  w=2(0.265) l=0(0.117)  mIoU=19.98  box=0.027  ground=24.3 | crop seedling=3.9 | weed=31.8  (2s)
+Shot 21/32: loss=0.5883  w=0(0.088) l=2(0.000)  mIoU=19.98  box=0.038  (eval skipped)  (0s)
+Shot 22/32: loss=0.6565  w=6(0.437) l=1(0.036)  mIoU=19.98  box=0.070  (eval skipped)  (0s)
+Shot 23/32: loss=0.7991  w=5(0.084) l=6(0.046)  mIoU=19.98  box=0.033  (eval skipped)  (0s)
+Shot 24/32: loss=0.7865  w=0(0.220) l=6(0.107)  mIoU=17.68  box=0.043  ground=19.3 | crop seedling=4.0 | weed=29.8  (2s)
+Shot 25/32: loss=0.8012  w=1(0.190) l=6(0.158)  mIoU=17.68  box=0.128  (eval skipped)  (0s)
+Shot 26/32: loss=0.5894  w=0(0.177) l=2(0.177)  mIoU=17.68  box=0.108  (eval skipped)  (0s)
+Shot 27/32: loss=0.7187  w=6(0.119) l=0(0.095)  mIoU=17.68  box=0.043  (eval skipped)  (0s)
+Shot 28/32: loss=0.5779  w=0(0.321) l=2(0.104)  mIoU=23.52  box=0.072  ground=23.8 | crop seedling=3.0 | weed=43.7  (2s)
+Shot 29/32: loss=0.7732  w=0(0.192) l=6(0.050)  mIoU=23.52  box=0.130  (eval skipped)  (0s)
+Shot 30/32: loss=0.7778  w=0(0.337) l=6(0.158)  mIoU=23.52  box=0.062  (eval skipped)  (0s)
+Shot 31/32: loss=0.7547  w=0(0.439) l=6(0.094)  mIoU=23.52  box=0.029  (eval skipped)  (0s)
+Shot 32/32: loss=0.7005  w=6(0.238) l=1(0.000)  mIoU=18.44  box=0.032  ground=25.5 | crop seedling=2.3 | weed=27.5  (2s)
+
+======================================================================
+  Baseline: 1.43 → Peak: 23.52@shot28 → Final: 18.44 (Δ=+17.01)
+  Results: output/0424_exp1_san_v11/cwfid/san_v11_shots32_q0.95_lr0.001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

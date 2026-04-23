@@ -1,0 +1,52 @@
+[2026-04-23 04:07:09] ================================================================
+[2026-04-23 04:07:09]   LR sweep extension: LR=5e-4 × 8 datasets × seed 42
+[2026-04-23 04:07:09] ================================================================
+[2026-04-23 04:07:09] GPU0 START cub_200
+[2026-04-23 04:07:09] GPU1 START atlantis
+[2026-04-23 04:11:15] GPU1 DONE  atlantis  rc=0
+[2026-04-23 04:11:15] GPU1 START deepcrack
+[2026-04-23 04:14:20] GPU1 DONE  deepcrack  rc=0
+[2026-04-23 04:14:20] GPU1 START paxray_mediastinum
+[2026-04-23 04:16:30] GPU0 DONE  cub_200  rc=0
+[2026-04-23 04:16:30] GPU0 START pst900
+[2026-04-23 04:16:38] GPU1 DONE  paxray_mediastinum  rc=0
+[2026-04-23 04:16:38] GPU1 START kvasir_instrument
+[2026-04-23 04:19:07] GPU1 DONE  kvasir_instrument  rc=0
+[2026-04-23 04:19:07] GPU1 queue empty
+[2026-04-23 04:23:25] GPU0 DONE  pst900  rc=0
+[2026-04-23 04:23:25] GPU0 START paxray_bones
+[2026-04-23 04:25:40] GPU0 DONE  paxray_bones  rc=0
+[2026-04-23 04:25:40] GPU0 START paxray_lungs
+[2026-04-23 04:27:55] GPU0 DONE  paxray_lungs  rc=0
+[2026-04-23 04:27:55] GPU0 queue empty
+[2026-04-23 04:27:55] GPU0 rc=0
+[2026-04-23 04:27:55] GPU1 rc=0
+[2026-04-23 04:27:55] ================================================================
+[2026-04-23 04:27:55] Re-analyze with all 5 LRs...
+[2026-04-23 04:27:55] ================================================================
+
+==============================================================================
+      LR |   N |   mΔfinal |    mΔpeak |  catastr |  regr
+------------------------------------------------------------------------------
+    1e-3 |   8 |     -0.65 |    +12.72 |        4 |     4
+    5e-4 |   8 |     +6.55 |    +12.80 |        1 |     2
+    3e-4 |   8 |     +8.09 |    +11.03 |        1 |     2
+    1e-4 |   8 |     +5.69 |     +5.71 |        0 |     1
+    5e-5 |   8 |     +2.17 |     +2.17 |        0 |     1
+------------------------------------------------------------------------------
+
+OPTIMAL LR: 1e-4
+
+Per-dataset ΔFinal at LR=1e-4:
+  atlantis               base= 38.96  peak= 38.96  final= 38.95  Δfinal= -0.01 regr
+  cub_200                base=  8.71  peak=  8.97  final=  8.97  Δfinal= +0.26
+  deepcrack              base= 19.60  peak= 34.84  final= 34.84  Δfinal=+15.24
+  kvasir_instrument      base= 62.33  peak= 62.55  final= 62.55  Δfinal= +0.22
+  paxray_bones           base= 41.79  peak= 49.56  final= 49.40  Δfinal= +7.61
+  paxray_lungs           base= 24.83  peak= 34.16  final= 34.16  Δfinal= +9.33
+  paxray_mediastinum     base= 22.71  peak= 30.84  final= 30.84  Δfinal= +8.13
+  pst900                 base= 53.63  peak= 58.40  final= 58.40  Δfinal= +4.77
+
+Wrote: /tmp/san_optimal_lr.txt
+
+[2026-04-23 04:27:57] DONE

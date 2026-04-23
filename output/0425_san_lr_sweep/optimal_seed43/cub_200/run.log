@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: cub_200  (C=201)
+Train pool: 5994, Val: 400
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 202, 768]
+Support: 64 shots (seed=43)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 8.71  (background=83.7 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0 | Groove billed Ani=88.6 | Crested Auklet=92.2...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.6931  w=1(0.457) l=0(0.443)  mIoU=8.71  box=0.361  (eval skipped)  (1s)
+Shot 2/64: loss=0.7865  w=0(0.254) l=3(0.000)  mIoU=8.71  box=0.106  (eval skipped)  (1s)
+Shot 3/64: SKIP[box_small_0.0128]  mIoU=8.71  (1s)
+Shot 4/64: loss=0.6931  w=0(0.435) l=10(0.000)  mIoU=8.70  box=0.160  background=83.7 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 5/64: loss=0.6931  w=0(0.463) l=2(0.000)  mIoU=8.70  box=0.217  (eval skipped)  (1s)
+Shot 6/64: loss=0.7912  w=0(0.355) l=2(0.000)  mIoU=8.70  box=0.087  (eval skipped)  (1s)
+Shot 7/64: loss=0.6928  w=0(0.492) l=2(0.000)  mIoU=8.70  box=0.436  (eval skipped)  (1s)
+Shot 8/64: loss=0.6928  w=0(0.500) l=2(0.000)  mIoU=8.71  box=0.072  background=83.7 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 9/64: loss=0.6928  w=0(1.000) l=2(0.000)  mIoU=8.71  box=0.065  (eval skipped)  (1s)
+Shot 10/64: loss=0.6930  w=12(0.126) l=3(0.000)  mIoU=8.71  box=0.106  (eval skipped)  (1s)
+Shot 11/64: loss=0.6928  w=0(0.867) l=11(0.000)  mIoU=8.71  box=0.126  (eval skipped)  (0s)
+Shot 12/64: loss=0.7212  w=5(0.447) l=2(0.000)  mIoU=8.71  box=0.142  background=83.8 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 13/64: loss=0.6925  w=0(0.905) l=11(0.000)  mIoU=8.71  box=0.077  (eval skipped)  (1s)
+Shot 14/64: loss=0.6925  w=5(0.470) l=2(0.000)  mIoU=8.71  box=0.303  (eval skipped)  (1s)
+Shot 15/64: loss=0.6914  w=0(1.000) l=2(0.000)  mIoU=8.71  box=0.066  (eval skipped)  (1s)
+Shot 16/64: loss=0.6921  w=0(0.467) l=3(0.000)  mIoU=8.74  box=0.363  background=84.0 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 17/64: loss=0.6917  w=0(0.405) l=2(0.000)  mIoU=8.74  box=0.148  (eval skipped)  (1s)
+Shot 18/64: SKIP[tie_iou w=0(0.000) l=2(0.000)]  mIoU=8.74  (1s)
+Shot 19/64: loss=0.6971  w=8(0.853) l=2(0.419)  mIoU=8.74  box=0.071  (eval skipped)  (1s)
+Shot 20/64: SKIP[tie_iou w=0(0.000) l=12(0.000)]  mIoU=8.74  (31s)
+Shot 21/64: loss=0.6922  w=9(0.359) l=2(0.000)  mIoU=8.74  box=0.160  (eval skipped)  (1s)
+Shot 22/64: loss=0.6905  w=0(0.498) l=2(0.383)  mIoU=8.74  box=0.037  (eval skipped)  (1s)
+Shot 23/64: loss=0.6915  w=0(0.188) l=2(0.000)  mIoU=8.74  box=0.048  (eval skipped)  (1s)
+Shot 24/64: loss=0.6929  w=0(0.323) l=2(0.000)  mIoU=8.75  box=0.084  background=84.3 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 25/64: loss=0.7057  w=1(0.439) l=2(0.000)  mIoU=8.75  box=0.236  (eval skipped)  (1s)
+Shot 26/64: loss=0.6895  w=0(0.481) l=3(0.000)  mIoU=8.75  box=0.104  (eval skipped)  (1s)
+Shot 27/64: loss=0.6907  w=0(0.399) l=11(0.000)  mIoU=8.75  box=0.164  (eval skipped)  (1s)
+Shot 28/64: loss=0.6904  w=0(0.275) l=2(0.000)  mIoU=8.76  box=0.157  background=84.5 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 29/64: loss=0.6920  w=8(0.483) l=2(0.000)  mIoU=8.76  box=0.051  (eval skipped)  (1s)
+Shot 30/64: loss=0.6965  w=2(0.383) l=0(0.342)  mIoU=8.76  box=0.085  (eval skipped)  (1s)
+Shot 31/64: loss=0.6974  w=3(0.479) l=0(0.467)  mIoU=8.76  box=0.400  (eval skipped)  (1s)
+Shot 32/64: loss=0.6897  w=0(1.000) l=1(0.000)  mIoU=8.76  box=0.121  background=84.6 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (32s)
+Shot 33/64: loss=0.6865  w=1(0.483) l=2(0.472)  mIoU=8.76  box=0.162  (eval skipped)  (1s)
+Shot 34/64: loss=0.6915  w=5(0.399) l=3(0.077)  mIoU=8.76  box=0.286  (eval skipped)  (1s)
+Shot 35/64: loss=0.6867  w=0(0.492) l=11(0.000)  mIoU=8.76  box=0.052  (eval skipped)  (1s)
+Shot 36/64: loss=0.6917  w=0(0.420) l=2(0.000)  mIoU=8.76  box=0.129  background=84.9 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (32s)
+Shot 37/64: SKIP[box_large_0.5664]  mIoU=8.76  (1s)
+Shot 38/64: SKIP[box_small_0.0121]  mIoU=8.76  (1s)
+Shot 39/64: loss=0.6888  w=0(0.453) l=3(0.000)  mIoU=8.76  box=0.153  (eval skipped)  (1s)
+Shot 40/64: loss=0.6823  w=0(1.000) l=2(0.000)  mIoU=8.77  box=0.050  background=85.2 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (31s)
+Shot 41/64: loss=0.6889  w=0(0.483) l=11(0.465)  mIoU=8.77  box=0.168  (eval skipped)  (1s)
+Shot 42/64: loss=0.6812  w=0(0.482) l=2(0.000)  mIoU=8.77  box=0.098  (eval skipped)  (1s)
+Shot 43/64: loss=0.6831  w=0(0.754) l=2(0.030)  mIoU=8.77  box=0.219  (eval skipped)  (1s)
+Shot 44/64: loss=0.6909  w=9(0.484) l=13(0.003)  mIoU=8.81  box=0.154  background=85.8 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 45/64: loss=0.6873  w=0(0.432) l=2(0.000)  mIoU=8.81  box=0.112  (eval skipped)  (1s)
+Shot 46/64: loss=0.6842  w=0(0.422) l=3(0.000)  mIoU=8.81  box=0.259  (eval skipped)  (1s)
+Shot 47/64: loss=0.6889  w=0(0.822) l=2(0.000)  mIoU=8.81  box=0.101  (eval skipped)  (1s)
+Shot 48/64: loss=0.6847  w=0(0.663) l=11(0.000)  mIoU=8.82  box=0.182  background=86.2 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+Shot 49/64: loss=0.6818  w=0(0.484) l=11(0.000)  mIoU=8.82  box=0.228  (eval skipped)  (1s)
+Shot 50/64: loss=0.6820  w=0(0.477) l=2(0.000)  mIoU=8.82  box=0.246  (eval skipped)  (1s)
+Shot 51/64: loss=0.6776  w=0(0.629) l=2(0.000)  mIoU=8.82  box=0.124  (eval skipped)  (1s)
+Shot 52/64: loss=0.6877  w=0(0.069) l=2(0.000)  mIoU=8.84  box=0.165  background=87.0 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (31s)
+Shot 53/64: loss=0.6826  w=8(0.874) l=2(0.000)  mIoU=8.84  box=0.151  (eval skipped)  (1s)
+Shot 54/64: loss=0.6921  w=0(0.417) l=11(0.000)  mIoU=8.84  box=0.076  (eval skipped)  (1s)
+Shot 55/64: loss=0.6759  w=0(0.459) l=2(0.000)  mIoU=8.84  box=0.210  (eval skipped)  (1s)
+Shot 56/64: loss=0.6823  w=0(0.039) l=2(0.000)  mIoU=8.86  box=0.093  background=87.7 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (31s)
+Shot 57/64: loss=0.6745  w=0(0.972) l=2(0.000)  mIoU=8.86  box=0.062  (eval skipped)  (1s)
+Shot 58/64: loss=0.6715  w=8(0.479) l=11(0.000)  mIoU=8.86  box=0.423  (eval skipped)  (1s)
+Shot 59/64: loss=0.6694  w=0(1.000) l=2(0.000)  mIoU=8.86  box=0.024  (eval skipped)  (1s)
+Shot 60/64: loss=0.6773  w=0(0.894) l=2(0.000)  mIoU=8.88  box=0.121  background=88.5 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (31s)
+Shot 61/64: loss=0.6803  w=0(0.976) l=2(0.000)  mIoU=8.88  box=0.135  (eval skipped)  (1s)
+Shot 62/64: loss=0.6604  w=0(1.000) l=2(0.000)  mIoU=8.88  box=0.083  (eval skipped)  (1s)
+Shot 63/64: loss=0.6541  w=0(1.000) l=2(0.000)  mIoU=8.88  box=0.048  (eval skipped)  (1s)
+Shot 64/64: loss=0.7024  w=5(0.021) l=1(0.000)  mIoU=8.90  box=0.193  background=89.3 | Black-footed Albatross=0.0 | Laysan Albatross=0.0 | Sooty Albatross=0.0  (30s)
+
+======================================================================
+  Baseline: 8.71 → Peak: 8.90@shot64 → Final: 8.90 (Δ=+0.19)
+  Results: output/0425_san_lr_sweep/optimal_seed43/cub_200/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed43_pres-loser-w0.1-tau0.8.json
+======================================================================
+

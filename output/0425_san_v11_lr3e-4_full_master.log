@@ -1,0 +1,40 @@
+[2026-04-23 04:35:13] ================================================================
+[2026-04-23 04:35:13]   Fill in 3e-4 full 21-ds (symlink 8, run 13)
+[2026-04-23 04:35:13] ================================================================
+[2026-04-23 04:35:13]   linked: pst900
+[2026-04-23 04:35:13]   linked: paxray_bones
+[2026-04-23 04:35:13]   linked: paxray_lungs
+[2026-04-23 04:35:13]   linked: paxray_mediastinum
+[2026-04-23 04:35:13]   linked: kvasir_instrument
+[2026-04-23 04:35:13]   linked: cub_200
+[2026-04-23 04:35:13]   linked: deepcrack
+[2026-04-23 04:35:13]   linked: atlantis
+[2026-04-23 04:35:13] GPU0 START foodseg
+[2026-04-23 04:35:13] GPU1 START bdd100k
+[2026-04-23 04:40:35] GPU1 DONE  bdd100k  rc=0
+[2026-04-23 04:40:35] GPU1 START suim
+[2026-04-23 04:42:31] GPU1 DONE  suim  rc=0
+[2026-04-23 04:42:31] GPU1 START floodnet
+[2026-04-23 04:45:57] GPU0 DONE  foodseg  rc=0
+[2026-04-23 04:45:57] GPU0 START isaid
+[2026-04-23 04:46:32] GPU1 DONE  floodnet  rc=0
+[2026-04-23 04:46:32] GPU1 START zerowaste
+[2026-04-23 04:50:58] GPU0 DONE  isaid  rc=0
+[2026-04-23 04:50:58] GPU0 START mhp_v1
+[2026-04-23 04:55:16] GPU1 DONE  zerowaste  rc=0
+[2026-04-23 04:55:16] GPU1 START worldfloods
+[2026-04-23 04:55:21] GPU0 DONE  mhp_v1  rc=0
+[2026-04-23 04:55:21] GPU0 START uavid
+[2026-04-23 04:59:09] GPU1 DONE  worldfloods  rc=0
+[2026-04-23 04:59:09] GPU1 START chase_db1
+[2026-04-23 04:59:28] GPU1 DONE  chase_db1  rc=0
+[2026-04-23 04:59:28] GPU1 empty
+[2026-04-23 04:59:49] GPU0 DONE  uavid  rc=0
+[2026-04-23 04:59:49] GPU0 START corrosion_cs
+[2026-04-23 05:02:42] GPU0 DONE  corrosion_cs  rc=0
+[2026-04-23 05:02:42] GPU0 START cwfid
+[2026-04-23 05:03:27] GPU0 DONE  cwfid  rc=0
+[2026-04-23 05:03:27] GPU0 START paxray_diaphragm
+[2026-04-23 05:05:42] GPU0 DONE  paxray_diaphragm  rc=0
+[2026-04-23 05:05:42] GPU0 empty
+[2026-04-23 05:05:42] DONE

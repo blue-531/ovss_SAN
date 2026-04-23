@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: paxray_lungs  (C=2)
+Train pool: 598, Val: 180
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 3, 768]
+Support: 64 shots (seed=43)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 24.83  (others=17.2 | lung=32.5)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.7160  w=1(0.607) l=11(0.000)  mIoU=24.83  box=0.086  (eval skipped)  (0s)
+Shot 2/64: loss=0.7780  w=1(0.206) l=2(0.042)  mIoU=24.83  box=0.195  (eval skipped)  (0s)
+Shot 3/64: loss=0.6932  w=7(0.099) l=11(0.000)  mIoU=24.83  box=0.053  (eval skipped)  (0s)
+Shot 4/64: loss=0.7574  w=7(0.544) l=11(0.000)  mIoU=24.82  box=0.140  others=17.1 | lung=32.5  (7s)
+Shot 5/64: loss=0.7221  w=7(1.000) l=12(0.236)  mIoU=24.82  box=0.145  (eval skipped)  (0s)
+Shot 6/64: loss=0.7079  w=4(1.000) l=11(0.272)  mIoU=24.82  box=0.092  (eval skipped)  (0s)
+Shot 7/64: loss=0.7037  w=7(0.997) l=11(0.000)  mIoU=24.82  box=0.074  (eval skipped)  (0s)
+Shot 8/64: loss=0.7035  w=10(0.341) l=0(0.149)  mIoU=24.92  box=0.353  others=17.3 | lung=32.5  (7s)
+Shot 9/64: loss=1.0885  w=10(0.371) l=0(0.076)  mIoU=24.92  box=0.209  (eval skipped)  (0s)
+Shot 10/64: loss=0.7255  w=7(0.707) l=11(0.082)  mIoU=24.92  box=0.136  (eval skipped)  (0s)
+Shot 11/64: loss=0.7039  w=7(1.000) l=12(0.000)  mIoU=24.92  box=0.067  (eval skipped)  (0s)
+Shot 12/64: loss=0.7116  w=7(1.000) l=12(0.313)  mIoU=25.09  box=0.164  others=17.6 | lung=32.6  (7s)
+Shot 13/64: loss=0.7586  w=7(0.624) l=11(0.000)  mIoU=25.09  box=0.182  (eval skipped)  (0s)
+Shot 14/64: loss=0.7144  w=4(0.714) l=12(0.210)  mIoU=25.09  box=0.167  (eval skipped)  (0s)
+Shot 15/64: loss=0.7362  w=7(0.554) l=11(0.297)  mIoU=25.09  box=0.120  (eval skipped)  (0s)
+Shot 16/64: loss=0.7651  w=7(0.476) l=13(0.179)  mIoU=25.23  box=0.088  others=17.8 | lung=32.7  (7s)
+Shot 17/64: loss=0.7514  w=4(1.000) l=12(0.260)  mIoU=25.23  box=0.066  (eval skipped)  (0s)
+Shot 18/64: loss=0.8700  w=10(0.242) l=0(0.043)  mIoU=25.23  box=0.217  (eval skipped)  (0s)
+Shot 19/64: loss=0.7254  w=1(0.593) l=11(0.000)  mIoU=25.23  box=0.171  (eval skipped)  (0s)
+Shot 20/64: loss=0.7552  w=7(1.000) l=2(0.000)  mIoU=25.44  box=0.033  others=18.1 | lung=32.8  (7s)
+Shot 21/64: loss=0.6995  w=7(1.000) l=12(0.000)  mIoU=25.44  box=0.086  (eval skipped)  (0s)
+Shot 22/64: loss=0.7680  w=10(0.277) l=2(0.081)  mIoU=25.44  box=0.298  (eval skipped)  (0s)
+Shot 23/64: loss=0.7328  w=5(1.000) l=12(0.047)  mIoU=25.44  box=0.061  (eval skipped)  (0s)
+Shot 24/64: loss=0.9208  w=10(0.465) l=0(0.128)  mIoU=25.74  box=0.234  others=18.6 | lung=32.9  (7s)
+Shot 25/64: loss=0.7723  w=10(0.375) l=2(0.125)  mIoU=25.74  box=0.325  (eval skipped)  (0s)
+Shot 26/64: loss=0.8282  w=10(0.251) l=0(0.033)  mIoU=25.74  box=0.186  (eval skipped)  (0s)
+Shot 27/64: loss=0.7486  w=7(0.279) l=11(0.000)  mIoU=25.74  box=0.119  (eval skipped)  (0s)
+Shot 28/64: loss=0.7505  w=7(0.367) l=2(0.000)  mIoU=26.20  box=0.033  others=19.3 | lung=33.1  (7s)
+Shot 29/64: loss=0.7410  w=7(0.388) l=11(0.000)  mIoU=26.20  box=0.072  (eval skipped)  (0s)
+Shot 30/64: loss=0.9143  w=6(0.237) l=0(0.079)  mIoU=26.20  box=0.248  (eval skipped)  (0s)
+Shot 31/64: loss=0.8019  w=7(1.000) l=0(0.000)  mIoU=26.20  box=0.039  (eval skipped)  (0s)
+Shot 32/64: loss=0.7370  w=7(0.999) l=12(0.000)  mIoU=26.90  box=0.080  others=20.4 | lung=33.4  (7s)
+Shot 33/64: loss=0.7329  w=7(0.634) l=11(0.000)  mIoU=26.90  box=0.155  (eval skipped)  (0s)
+Shot 34/64: loss=0.6938  w=10(0.269) l=0(0.062)  mIoU=26.90  box=0.253  (eval skipped)  (0s)
+Shot 35/64: loss=0.7029  w=7(0.496) l=12(0.004)  mIoU=26.90  box=0.042  (eval skipped)  (0s)
+Shot 36/64: loss=0.8454  w=6(0.505) l=0(0.132)  mIoU=27.93  box=0.225  others=22.0 | lung=33.8  (7s)
+Shot 37/64: loss=0.7260  w=7(1.000) l=11(0.089)  mIoU=27.93  box=0.109  (eval skipped)  (0s)
+Shot 38/64: loss=0.8397  w=10(0.248) l=0(0.022)  mIoU=27.93  box=0.317  (eval skipped)  (0s)
+Shot 39/64: loss=0.6941  w=10(0.294) l=0(0.040)  mIoU=27.93  box=0.180  (eval skipped)  (0s)
+Shot 40/64: loss=0.7535  w=4(0.499) l=11(0.001)  mIoU=29.12  box=0.072  others=23.9 | lung=34.3  (7s)
+Shot 41/64: loss=0.8140  w=10(0.316) l=0(0.019)  mIoU=29.12  box=0.328  (eval skipped)  (0s)
+Shot 42/64: loss=0.7463  w=10(0.347) l=0(0.032)  mIoU=29.12  box=0.173  (eval skipped)  (0s)
+Shot 43/64: loss=0.7619  w=10(0.413) l=2(0.076)  mIoU=29.12  box=0.239  (eval skipped)  (0s)
+Shot 44/64: loss=1.1332  w=10(0.201) l=0(0.002)  mIoU=30.44  box=0.123  others=25.9 | lung=34.9  (6s)
+Shot 45/64: loss=0.7085  w=6(0.305) l=2(0.074)  mIoU=30.44  box=0.217  (eval skipped)  (0s)
+Shot 46/64: loss=0.6820  w=7(0.285) l=0(0.058)  mIoU=30.44  box=0.208  (eval skipped)  (0s)
+Shot 47/64: loss=0.7624  w=10(0.261) l=2(0.063)  mIoU=30.44  box=0.302  (eval skipped)  (0s)
+Shot 48/64: loss=0.7541  w=1(0.259) l=0(0.040)  mIoU=31.88  box=0.167  others=28.2 | lung=35.6  (7s)
+Shot 49/64: loss=0.7185  w=6(0.261) l=0(0.075)  mIoU=31.88  box=0.280  (eval skipped)  (0s)
+Shot 50/64: loss=0.7495  w=6(0.162) l=2(0.011)  mIoU=31.88  box=0.208  (eval skipped)  (0s)
+Shot 51/64: loss=0.6952  w=7(0.982) l=12(0.141)  mIoU=31.88  box=0.091  (eval skipped)  (0s)
+Shot 52/64: loss=0.6944  w=7(0.572) l=12(0.016)  mIoU=33.05  box=0.086  others=30.0 | lung=36.2  (7s)
+Shot 53/64: loss=0.7135  w=7(1.000) l=12(0.007)  mIoU=33.05  box=0.124  (eval skipped)  (0s)
+Shot 54/64: loss=0.7583  w=1(0.325) l=0(0.081)  mIoU=33.05  box=0.277  (eval skipped)  (0s)
+Shot 55/64: loss=0.7483  w=7(0.218) l=11(0.057)  mIoU=33.05  box=0.214  (eval skipped)  (0s)
+Shot 56/64: loss=0.7072  w=7(0.667) l=11(0.000)  mIoU=34.23  box=0.087  others=31.7 | lung=36.7  (7s)
+Shot 57/64: loss=0.7141  w=10(0.220) l=0(0.022)  mIoU=34.23  box=0.181  (eval skipped)  (0s)
+Shot 58/64: loss=0.7032  w=7(1.000) l=11(0.000)  mIoU=34.23  box=0.054  (eval skipped)  (0s)
+Shot 59/64: loss=0.7253  w=6(0.412) l=11(0.148)  mIoU=34.23  box=0.370  (eval skipped)  (0s)
+Shot 60/64: loss=0.6805  w=6(0.247) l=0(0.056)  mIoU=34.78  box=0.216  others=32.6 | lung=37.0  (7s)
+Shot 61/64: loss=0.7933  w=10(0.339) l=0(0.097)  mIoU=34.78  box=0.266  (eval skipped)  (0s)
+Shot 62/64: loss=0.6742  w=10(0.362) l=0(0.000)  mIoU=34.78  box=0.077  (eval skipped)  (0s)
+Shot 63/64: loss=0.7301  w=7(0.319) l=11(0.000)  mIoU=34.78  box=0.092  (eval skipped)  (0s)
+Shot 64/64: loss=0.7181  w=10(0.220) l=0(0.054)  mIoU=35.30  box=0.214  others=33.4 | lung=37.2  (7s)
+
+======================================================================
+  Baseline: 24.83 → Peak: 35.30@shot64 → Final: 35.30 (Δ=+10.47)
+  Results: output/0425_san_lr_sweep/optimal_seed43/paxray_lungs/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed43_pres-loser-w0.1-tau0.8.json
+======================================================================
+

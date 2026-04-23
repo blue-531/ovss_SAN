@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: bdd100k  (C=19)
+Train pool: 6996, Val: 200
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 20, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 42.42  (road=86.5 | sidewalk=46.7 | building=78.4 | wall=22.2 | fence=41.4 | pole=3.5...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.7312  w=7(0.141) l=3(0.086)  mIoU=42.42  box=0.074  (eval skipped)  (1s)
+Shot 2/64: loss=0.7324  w=13(0.458) l=8(0.368)  mIoU=42.42  box=0.093  (eval skipped)  (1s)
+Shot 3/64: loss=0.7279  w=7(0.201) l=11(0.185)  mIoU=42.42  box=0.043  (eval skipped)  (1s)
+Shot 4/64: loss=0.7119  w=13(0.429) l=11(0.331)  mIoU=42.42  box=0.120  road=86.6 | sidewalk=46.6 | building=78.4 | wall=22.2  (16s)
+Shot 5/64: loss=0.7094  w=7(0.327) l=11(0.240)  mIoU=42.42  box=0.144  (eval skipped)  (1s)
+Shot 6/64: loss=0.7574  w=10(0.518) l=3(0.382)  mIoU=42.42  box=0.059  (eval skipped)  (0s)
+Shot 7/64: loss=0.7583  w=13(0.461) l=6(0.454)  mIoU=42.42  box=0.203  (eval skipped)  (1s)
+Shot 8/64: loss=0.7207  w=4(0.317) l=11(0.260)  mIoU=42.42  box=0.113  road=86.6 | sidewalk=46.7 | building=78.4 | wall=22.2  (16s)
+Shot 9/64: loss=0.7294  w=11(0.499) l=7(0.437)  mIoU=42.42  box=0.141  (eval skipped)  (1s)
+Shot 10/64: loss=0.7187  w=13(0.485) l=10(0.453)  mIoU=42.42  box=0.141  (eval skipped)  (1s)
+Shot 11/64: loss=0.7070  w=4(0.434) l=8(0.316)  mIoU=42.42  box=0.348  (eval skipped)  (1s)
+Shot 12/64: loss=0.7483  w=7(0.781) l=11(0.251)  mIoU=42.42  box=0.046  road=86.6 | sidewalk=46.7 | building=78.4 | wall=22.2  (17s)
+Shot 13/64: loss=0.7094  w=4(0.468) l=13(0.348)  mIoU=42.42  box=0.120  (eval skipped)  (1s)
+Shot 14/64: loss=0.7208  w=2(0.539) l=13(0.500)  mIoU=42.42  box=0.053  (eval skipped)  (1s)
+Shot 15/64: loss=0.7207  w=10(0.253) l=11(0.185)  mIoU=42.42  box=0.062  (eval skipped)  (1s)
+Shot 16/64: loss=0.7097  w=0(0.101) l=12(0.044)  mIoU=42.42  box=0.097  road=86.6 | sidewalk=46.7 | building=78.4 | wall=22.2  (16s)
+Shot 17/64: loss=0.7428  w=13(0.521) l=7(0.324)  mIoU=42.42  box=0.094  (eval skipped)  (1s)
+Shot 18/64: loss=0.7436  w=12(0.337) l=13(0.292)  mIoU=42.42  box=0.057  (eval skipped)  (1s)
+Shot 19/64: loss=0.7673  w=8(0.415) l=6(0.145)  mIoU=42.42  box=0.099  (eval skipped)  (0s)
+Shot 20/64: loss=0.7441  w=4(0.380) l=13(0.192)  mIoU=42.42  box=0.081  road=86.6 | sidewalk=46.7 | building=78.4 | wall=22.2  (16s)
+Shot 21/64: loss=0.7682  w=3(0.231) l=10(0.223)  mIoU=42.42  box=0.032  (eval skipped)  (1s)
+Shot 22/64: loss=0.7418  w=13(0.942) l=1(0.714)  mIoU=42.42  box=0.054  (eval skipped)  (1s)
+Shot 23/64: loss=0.7926  w=11(0.313) l=7(0.308)  mIoU=42.42  box=0.191  (eval skipped)  (1s)
+Shot 24/64: loss=0.7466  w=5(0.300) l=13(0.267)  mIoU=42.42  box=0.202  road=86.6 | sidewalk=46.7 | building=78.4 | wall=22.2  (16s)
+Shot 25/64: loss=0.7366  w=11(0.411) l=7(0.299)  mIoU=42.42  box=0.122  (eval skipped)  (1s)
+Shot 26/64: loss=0.7656  w=12(1.000) l=4(0.899)  mIoU=42.42  box=0.086  (eval skipped)  (0s)
+Shot 27/64: loss=0.7318  w=7(0.484) l=5(0.437)  mIoU=42.42  box=0.074  (eval skipped)  (1s)
+Shot 28/64: loss=0.7154  w=8(0.465) l=7(0.458)  mIoU=42.42  box=0.303  road=86.6 | sidewalk=46.8 | building=78.4 | wall=22.2  (16s)
+Shot 29/64: loss=0.7239  w=5(0.478) l=13(0.362)  mIoU=42.42  box=0.117  (eval skipped)  (1s)
+Shot 30/64: loss=0.7107  w=9(0.307) l=11(0.198)  mIoU=42.42  box=0.089  (eval skipped)  (1s)
+Shot 31/64: loss=0.7280  w=12(0.413) l=5(0.191)  mIoU=42.42  box=0.112  (eval skipped)  (1s)
+Shot 32/64: loss=0.7463  w=3(0.154) l=10(0.083)  mIoU=42.42  box=0.083  road=86.6 | sidewalk=46.8 | building=78.4 | wall=22.2  (16s)
+Shot 33/64: loss=0.7269  w=7(0.373) l=11(0.211)  mIoU=42.42  box=0.063  (eval skipped)  (1s)
+Shot 34/64: loss=0.7366  w=8(0.656) l=6(0.575)  mIoU=42.42  box=0.213  (eval skipped)  (1s)
+Shot 35/64: loss=0.7211  w=13(0.363) l=8(0.099)  mIoU=42.42  box=0.220  (eval skipped)  (1s)
+Shot 36/64: loss=0.7177  w=10(0.576) l=5(0.469)  mIoU=42.43  box=0.087  road=86.6 | sidewalk=47.0 | building=78.4 | wall=22.2  (16s)
+Shot 37/64: loss=0.7063  w=8(0.480) l=7(0.270)  mIoU=42.43  box=0.081  (eval skipped)  (1s)
+Shot 38/64: loss=0.7016  w=13(0.409) l=5(0.360)  mIoU=42.43  box=0.170  (eval skipped)  (1s)
+Shot 39/64: loss=0.7230  w=13(0.415) l=3(0.261)  mIoU=42.43  box=0.180  (eval skipped)  (1s)
+Shot 40/64: loss=0.7313  w=12(0.405) l=5(0.365)  mIoU=42.44  box=0.036  road=86.6 | sidewalk=47.0 | building=78.4 | wall=22.3  (16s)
+Shot 41/64: loss=0.7324  w=7(0.426) l=5(0.343)  mIoU=42.44  box=0.100  (eval skipped)  (1s)
+Shot 42/64: loss=0.7185  w=13(0.947) l=1(0.791)  mIoU=42.44  box=0.109  (eval skipped)  (1s)
+Shot 43/64: loss=0.7175  w=7(0.537) l=6(0.450)  mIoU=42.44  box=0.034  (eval skipped)  (1s)
+Shot 44/64: loss=0.7338  w=3(0.487) l=1(0.369)  mIoU=42.44  box=0.051  road=86.6 | sidewalk=47.0 | building=78.4 | wall=22.3  (16s)
+Shot 45/64: loss=0.7188  w=1(0.213) l=13(0.175)  mIoU=42.44  box=0.126  (eval skipped)  (1s)
+Shot 46/64: loss=0.7228  w=5(0.351) l=13(0.257)  mIoU=42.44  box=0.115  (eval skipped)  (1s)
+Shot 47/64: loss=0.7164  w=7(0.269) l=8(0.228)  mIoU=42.44  box=0.040  (eval skipped)  (1s)
+Shot 48/64: loss=0.7176  w=10(0.224) l=4(0.213)  mIoU=42.45  box=0.074  road=86.6 | sidewalk=47.1 | building=78.4 | wall=22.3  (16s)
+Shot 49/64: loss=0.7361  w=2(0.320) l=9(0.268)  mIoU=42.45  box=0.108  (eval skipped)  (1s)
+Shot 50/64: loss=0.7210  w=3(0.487) l=4(0.362)  mIoU=42.45  box=0.161  (eval skipped)  (1s)
+Shot 51/64: loss=0.7184  w=5(0.529) l=10(0.463)  mIoU=42.45  box=0.071  (eval skipped)  (1s)
+Shot 52/64: loss=0.7683  w=13(0.476) l=1(0.325)  mIoU=42.45  box=0.032  road=86.7 | sidewalk=47.1 | building=78.4 | wall=22.3  (16s)
+Shot 53/64: loss=0.7113  w=7(0.330) l=5(0.278)  mIoU=42.45  box=0.121  (eval skipped)  (1s)
+Shot 54/64: loss=0.7403  w=6(0.420) l=13(0.174)  mIoU=42.45  box=0.120  (eval skipped)  (1s)
+Shot 55/64: loss=0.7194  w=13(0.701) l=1(0.594)  mIoU=42.45  box=0.067  (eval skipped)  (1s)
+Shot 56/64: loss=0.6982  w=7(0.478) l=8(0.416)  mIoU=42.45  box=0.290  road=86.7 | sidewalk=47.1 | building=78.4 | wall=22.3  (16s)
+Shot 57/64: loss=0.7409  w=1(0.883) l=13(0.502)  mIoU=42.45  box=0.052  (eval skipped)  (1s)
+Shot 58/64: loss=0.7444  w=13(0.209) l=4(0.040)  mIoU=42.45  box=0.108  (eval skipped)  (1s)
+Shot 59/64: loss=0.7164  w=13(0.296) l=0(0.228)  mIoU=42.45  box=0.085  (eval skipped)  (1s)
+Shot 60/64: loss=0.7196  w=9(0.395) l=5(0.365)  mIoU=42.46  box=0.275  road=86.7 | sidewalk=47.2 | building=78.4 | wall=22.4  (16s)
+Shot 61/64: loss=0.7203  w=2(1.000) l=1(0.792)  mIoU=42.46  box=0.086  (eval skipped)  (1s)
+Shot 62/64: loss=0.7201  w=13(0.354) l=6(0.199)  mIoU=42.46  box=0.252  (eval skipped)  (1s)
+Shot 63/64: loss=0.7212  w=13(0.327) l=1(0.206)  mIoU=42.46  box=0.055  (eval skipped)  (1s)
+Shot 64/64: loss=0.7193  w=10(0.250) l=5(0.195)  mIoU=42.46  box=0.045  road=86.7 | sidewalk=47.2 | building=78.4 | wall=22.4  (16s)
+
+======================================================================
+  Baseline: 42.42 → Peak: 42.46@shot60 → Final: 42.46 (Δ=+0.04)
+  Results: output/0425_san_v11_lr1e-4_full/bdd100k/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

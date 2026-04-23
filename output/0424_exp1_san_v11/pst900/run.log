@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: pst900  (C=5)
+Train pool: 597, Val: 288
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 6, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 53.63  (background=97.6 | fire extinguisher=37.9 | backpack=70.6 | drill=13.2 | human=48.9)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.001
+======================================================================
+Shot 1/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=53.63  (0s)
+Shot 2/64: loss=0.6931  w=0(1.000) l=12(0.861)  mIoU=53.63  box=0.083  (eval skipped)  (1s)
+Shot 3/64: loss=0.6922  w=0(1.000) l=3(0.036)  mIoU=53.63  box=0.050  (eval skipped)  (0s)
+Shot 4/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=54.22  (22s)
+Shot 5/64: loss=0.6898  w=0(1.000) l=3(0.997)  mIoU=54.22  box=0.046  (eval skipped)  (1s)
+Shot 6/64: loss=0.6847  w=0(1.000) l=2(0.000)  mIoU=54.22  box=0.086  (eval skipped)  (0s)
+Shot 7/64: loss=0.6838  w=6(0.827) l=3(0.327)  mIoU=54.22  box=0.144  (eval skipped)  (0s)
+Shot 8/64: loss=0.6838  w=4(0.343) l=2(0.050)  mIoU=57.51  box=0.020  background=98.4 | fire extinguisher=39.2 | backpack=71.7 | drill=29.5  (23s)
+Shot 9/64: loss=0.6653  w=0(1.000) l=3(0.906)  mIoU=57.51  box=0.053  (eval skipped)  (1s)
+Shot 10/64: loss=0.7104  w=13(0.597) l=11(0.219)  mIoU=57.51  box=0.117  (eval skipped)  (1s)
+Shot 11/64: loss=0.6420  w=0(1.000) l=3(0.000)  mIoU=57.51  box=0.118  (eval skipped)  (1s)
+Shot 12/64: loss=0.6521  w=4(0.326) l=2(0.301)  mIoU=61.23  box=0.026  background=98.7 | fire extinguisher=41.8 | backpack=74.1 | drill=42.3  (23s)
+Shot 13/64: loss=0.6332  w=0(1.000) l=3(0.000)  mIoU=61.23  box=0.043  (eval skipped)  (1s)
+Shot 14/64: loss=0.6004  w=0(1.000) l=3(0.000)  mIoU=61.23  box=0.061  (eval skipped)  (1s)
+Shot 15/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=61.23  (0s)
+Shot 16/64: loss=0.5633  w=0(1.000) l=3(0.252)  mIoU=63.44  box=0.077  background=98.9 | fire extinguisher=43.9 | backpack=76.4 | drill=47.7  (23s)
+Shot 17/64: loss=0.6004  w=6(0.787) l=3(0.406)  mIoU=63.44  box=0.075  (eval skipped)  (1s)
+Shot 18/64: loss=1.0125  w=3(0.385) l=8(0.324)  mIoU=63.44  box=0.069  (eval skipped)  (1s)
+Shot 19/64: loss=0.6814  w=5(0.484) l=3(0.266)  mIoU=63.44  box=0.231  (eval skipped)  (1s)
+Shot 20/64: loss=0.5859  w=5(0.561) l=3(0.421)  mIoU=65.23  box=0.104  background=99.0 | fire extinguisher=46.8 | backpack=77.6 | drill=48.5  (22s)
+Shot 21/64: loss=0.5193  w=5(0.497) l=3(0.022)  mIoU=65.23  box=0.297  (eval skipped)  (1s)
+Shot 22/64: loss=0.6351  w=8(0.663) l=2(0.034)  mIoU=65.23  box=0.159  (eval skipped)  (1s)
+Shot 23/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=65.23  (0s)
+Shot 24/64: loss=0.5106  w=9(0.842) l=3(0.390)  mIoU=65.77  box=0.045  background=99.1 | fire extinguisher=47.7 | backpack=78.3 | drill=45.7  (22s)
+Shot 25/64: loss=0.4685  w=0(1.000) l=2(0.000)  mIoU=65.77  box=0.061  (eval skipped)  (1s)
+Shot 26/64: loss=0.5557  w=8(0.826) l=3(0.361)  mIoU=65.77  box=0.033  (eval skipped)  (1s)
+Shot 27/64: loss=0.3868  w=0(1.000) l=3(0.991)  mIoU=65.77  box=0.064  (eval skipped)  (1s)
+Shot 28/64: loss=0.4902  w=7(0.785) l=3(0.449)  mIoU=64.18  box=0.026  background=99.1 | fire extinguisher=48.2 | backpack=78.1 | drill=36.3  (22s)
+Shot 29/64: loss=0.4440  w=0(1.000) l=3(0.038)  mIoU=64.18  box=0.097  (eval skipped)  (1s)
+Shot 30/64: loss=0.4094  w=6(0.381) l=2(0.000)  mIoU=64.18  box=0.038  (eval skipped)  (0s)
+Shot 31/64: loss=0.3580  w=9(0.809) l=2(0.346)  mIoU=64.18  box=0.048  (eval skipped)  (1s)
+Shot 32/64: loss=0.3299  w=0(1.000) l=2(0.802)  mIoU=57.68  box=0.041  background=98.9 | fire extinguisher=43.3 | backpack=70.9 | drill=17.0  (23s)
+Shot 33/64: loss=0.5044  w=4(0.458) l=3(0.393)  mIoU=57.68  box=0.047  (eval skipped)  (1s)
+Shot 34/64: loss=0.3652  w=0(1.000) l=3(0.000)  mIoU=57.68  box=0.058  (eval skipped)  (1s)
+Shot 35/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=57.68  (0s)
+Shot 36/64: loss=0.2546  w=9(0.843) l=2(0.320)  mIoU=51.12  box=0.057  background=98.6 | fire extinguisher=32.6 | backpack=60.8 | drill=8.2  (22s)
+Shot 37/64: loss=0.2807  w=0(0.422) l=3(0.047)  mIoU=51.12  box=0.052  (eval skipped)  (1s)
+Shot 38/64: loss=0.2555  w=0(0.489) l=11(0.192)  mIoU=51.12  box=0.076  (eval skipped)  (1s)
+Shot 39/64: loss=0.2299  w=7(0.381) l=3(0.279)  mIoU=51.12  box=0.064  (eval skipped)  (1s)
+Shot 40/64: loss=0.2276  w=0(1.000) l=2(0.371)  mIoU=38.55  box=0.054  background=98.0 | fire extinguisher=19.7 | backpack=32.5 | drill=2.9  (22s)
+Shot 41/64: loss=0.1771  w=0(1.000) l=3(0.000)  mIoU=38.55  box=0.083  (eval skipped)  (1s)
+Shot 42/64: loss=0.3482  w=0(1.000) l=11(0.786)  mIoU=38.55  box=0.115  (eval skipped)  (1s)
+Shot 43/64: loss=0.2475  w=0(1.000) l=2(0.000)  mIoU=38.55  box=0.141  (eval skipped)  (1s)
+Shot 44/64: loss=0.1682  w=0(1.000) l=3(0.023)  mIoU=30.59  box=0.053  background=97.6 | fire extinguisher=11.9 | backpack=13.9 | drill=2.8  (23s)
+Shot 45/64: loss=0.2852  w=0(1.000) l=11(0.866)  mIoU=30.59  box=0.053  (eval skipped)  (1s)
+Shot 46/64: loss=0.2405  w=8(0.566) l=2(0.000)  mIoU=30.59  box=0.132  (eval skipped)  (1s)
+Shot 47/64: loss=0.2347  w=0(1.000) l=3(0.616)  mIoU=30.59  box=0.030  (eval skipped)  (1s)
+Shot 48/64: loss=0.2065  w=8(0.588) l=3(0.510)  mIoU=23.00  box=0.411  background=97.3 | fire extinguisher=2.7 | backpack=4.1 | drill=2.1  (23s)
+Shot 49/64: loss=0.1326  w=5(0.429) l=3(0.102)  mIoU=23.00  box=0.053  (eval skipped)  (1s)
+Shot 50/64: loss=0.7263  w=3(0.955) l=2(0.950)  mIoU=23.00  box=0.044  (eval skipped)  (1s)
+Shot 51/64: loss=0.4074  w=4(1.000) l=2(0.902)  mIoU=23.00  box=0.030  (eval skipped)  (1s)
+Shot 52/64: loss=0.1605  w=8(0.867) l=3(0.494)  mIoU=19.84  box=0.210  background=97.2 | fire extinguisher=0.0 | backpack=0.0 | drill=2.0  (23s)
+Shot 53/64: loss=0.1290  w=0(1.000) l=3(0.000)  mIoU=19.84  box=0.056  (eval skipped)  (1s)
+Shot 54/64: loss=2.0158  w=3(0.428) l=1(0.312)  mIoU=19.84  box=0.127  (eval skipped)  (1s)
+Shot 55/64: loss=2.1145  w=2(0.508) l=8(0.405)  mIoU=19.84  box=0.090  (eval skipped)  (1s)
+Shot 56/64: loss=0.6424  w=13(0.778) l=11(0.287)  mIoU=19.80  box=0.025  background=97.2 | fire extinguisher=0.0 | backpack=0.0 | drill=1.8  (23s)
+Shot 57/64: loss=0.6385  w=11(0.533) l=3(0.481)  mIoU=19.80  box=0.042  (eval skipped)  (1s)
+Shot 58/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=19.80  (0s)
+Shot 59/64: loss=0.2958  w=4(1.000) l=3(0.000)  mIoU=19.80  box=0.022  (eval skipped)  (1s)
+Shot 60/64: loss=0.1568  w=5(0.651) l=2(0.039)  mIoU=19.76  box=0.070  background=97.2 | fire extinguisher=0.0 | backpack=0.0 | drill=1.6  (22s)
+Shot 61/64: loss=0.1253  w=6(0.361) l=3(0.321)  mIoU=19.76  box=0.022  (eval skipped)  (1s)
+Shot 62/64: loss=0.1493  w=0(1.000) l=3(0.454)  mIoU=19.76  box=0.041  (eval skipped)  (1s)
+Shot 63/64: loss=0.2901  w=4(0.482) l=2(0.061)  mIoU=19.76  box=0.088  (eval skipped)  (0s)
+Shot 64/64: loss=0.1247  w=0(1.000) l=2(0.000)  mIoU=19.51  box=0.043  background=97.2 | fire extinguisher=0.0 | backpack=0.0 | drill=0.4  (23s)
+
+======================================================================
+  Baseline: 53.63 → Peak: 65.77@shot24 → Final: 19.51 (Δ=-34.12)
+  Results: output/0424_exp1_san_v11/pst900/san_v11_shots64_q0.95_lr0.001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

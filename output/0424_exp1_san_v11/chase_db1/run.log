@@ -1,0 +1,36 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: chase_db1  (C=2)
+Train pool: 8, Val: 20
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 3, 768]
+Support: 8 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 4.40  (others=2.0 | blood vessels=6.8)
+
+======================================================================
+  SAN-v11 D-DPO: 8 shots, β=0.1, lr=0.001
+======================================================================
+Shot 1/8: loss=0.7555  w=1(0.056) l=2(0.011)  mIoU=4.40  box=0.056  (eval skipped)  (0s)
+Shot 2/8: loss=0.7645  w=1(0.148) l=2(0.025)  mIoU=4.40  box=0.380  (eval skipped)  (0s)
+Shot 3/8: loss=0.7190  w=1(0.078) l=2(0.027)  mIoU=4.40  box=0.150  (eval skipped)  (0s)
+Shot 4/8: SKIP[box_large_0.9732]  mIoU=4.68  (1s)
+Shot 5/8: loss=0.7172  w=1(0.164) l=2(0.038)  mIoU=4.68  box=0.461  (eval skipped)  (0s)
+Shot 6/8: loss=0.6840  w=1(0.130) l=2(0.024)  mIoU=4.68  box=0.345  (eval skipped)  (0s)
+Shot 7/8: loss=0.7081  w=1(0.148) l=2(0.024)  mIoU=4.68  box=0.372  (eval skipped)  (0s)
+Shot 8/8: loss=0.6754  w=1(0.146) l=2(0.026)  mIoU=5.51  box=0.467  others=4.1 | blood vessels=6.9  (1s)
+
+======================================================================
+  Baseline: 4.40 → Peak: 5.51@shot8 → Final: 5.51 (Δ=+1.11)
+  Results: output/0424_exp1_san_v11/chase_db1/san_v11_shots8_q0.95_lr0.001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

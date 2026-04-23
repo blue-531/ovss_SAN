@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: suim  (C=8)
+Train pool: 1525, Val: 110
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 9, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 48.54  (background (waterbody)=62.4 | human diver=68.9 | aquatic plants and sea-grass=23.5 | wrecks and ruins=61.4 | robots (auvs/rovs/instruments)=44.9 | reefs and invertebrates=52.7...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=1.0678  w=4(0.613) l=2(0.107)  mIoU=48.54  box=0.273  (eval skipped)  (0s)
+Shot 2/64: loss=0.8812  w=2(0.386) l=4(0.357)  mIoU=48.54  box=0.286  (eval skipped)  (0s)
+Shot 3/64: SKIP[box_large_0.5687]  mIoU=48.54  (0s)
+Shot 4/64: loss=0.7024  w=1(0.157) l=6(0.000)  mIoU=48.54  box=0.188  background (waterbody)=62.4 | human diver=68.9 | aquatic plants and sea-grass=23.5 | wrecks and ruins=61.4  (5s)
+Shot 5/64: SKIP[tie_iou w=0(0.022) l=1(0.022)]  mIoU=48.54  (0s)
+Shot 6/64: loss=0.7791  w=0(0.918) l=11(0.003)  mIoU=48.54  box=0.439  (eval skipped)  (0s)
+Shot 7/64: SKIP[tie_iou w=0(0.000) l=11(0.000)]  mIoU=48.54  (0s)
+Shot 8/64: loss=0.6931  w=0(0.549) l=2(0.000)  mIoU=48.54  box=0.426  background (waterbody)=62.4 | human diver=68.9 | aquatic plants and sea-grass=23.5 | wrecks and ruins=61.4  (5s)
+Shot 9/64: loss=1.0828  w=6(0.360) l=11(0.263)  mIoU=48.54  box=0.077  (eval skipped)  (0s)
+Shot 10/64: loss=0.8813  w=4(0.574) l=11(0.031)  mIoU=48.54  box=0.196  (eval skipped)  (0s)
+Shot 11/64: loss=0.9673  w=0(0.192) l=11(0.002)  mIoU=48.54  box=0.022  (eval skipped)  (0s)
+Shot 12/64: loss=0.7774  w=12(0.223) l=6(0.088)  mIoU=48.56  box=0.255  background (waterbody)=62.5 | human diver=68.9 | aquatic plants and sea-grass=23.6 | wrecks and ruins=61.4  (5s)
+Shot 13/64: loss=0.9838  w=11(0.516) l=12(0.094)  mIoU=48.56  box=0.099  (eval skipped)  (0s)
+Shot 14/64: loss=0.7180  w=2(0.135) l=0(0.005)  mIoU=48.56  box=0.072  (eval skipped)  (0s)
+Shot 15/64: loss=0.8453  w=4(0.942) l=2(0.156)  mIoU=48.56  box=0.457  (eval skipped)  (0s)
+Shot 16/64: loss=0.8041  w=2(0.536) l=12(0.325)  mIoU=48.62  box=0.278  background (waterbody)=62.6 | human diver=68.9 | aquatic plants and sea-grass=23.7 | wrecks and ruins=61.4  (5s)
+Shot 17/64: SKIP[tie_iou w=0(0.000) l=11(0.000)]  mIoU=48.62  (0s)
+Shot 18/64: loss=0.9122  w=4(0.919) l=12(0.407)  mIoU=48.62  box=0.089  (eval skipped)  (1s)
+Shot 19/64: loss=0.9275  w=4(0.695) l=11(0.198)  mIoU=48.62  box=0.132  (eval skipped)  (0s)
+Shot 20/64: loss=1.5877  w=4(0.624) l=1(0.080)  mIoU=48.70  box=0.062  background (waterbody)=62.7 | human diver=68.9 | aquatic plants and sea-grass=23.7 | wrecks and ruins=61.4  (5s)
+Shot 21/64: loss=1.0061  w=11(0.328) l=0(0.065)  mIoU=48.70  box=0.101  (eval skipped)  (0s)
+Shot 22/64: loss=0.7863  w=12(0.455) l=3(0.161)  mIoU=48.70  box=0.070  (eval skipped)  (0s)
+Shot 23/64: loss=0.6933  w=0(0.952) l=3(0.000)  mIoU=48.70  box=0.113  (eval skipped)  (0s)
+Shot 24/64: loss=1.5842  w=9(1.000) l=0(0.000)  mIoU=48.98  box=0.030  background (waterbody)=62.9 | human diver=68.9 | aquatic plants and sea-grass=23.9 | wrecks and ruins=61.5  (5s)
+Shot 25/64: loss=1.1480  w=4(0.872) l=2(0.145)  mIoU=48.98  box=0.108  (eval skipped)  (0s)
+Shot 26/64: loss=0.7759  w=1(0.460) l=0(0.204)  mIoU=48.98  box=0.039  (eval skipped)  (0s)
+Shot 27/64: loss=0.8718  w=2(0.221) l=9(0.133)  mIoU=48.98  box=0.103  (eval skipped)  (0s)
+Shot 28/64: loss=0.7708  w=9(0.611) l=11(0.371)  mIoU=49.48  box=0.325  background (waterbody)=63.1 | human diver=68.9 | aquatic plants and sea-grass=24.0 | wrecks and ruins=61.5  (5s)
+Shot 29/64: loss=0.9242  w=12(0.441) l=2(0.193)  mIoU=49.48  box=0.491  (eval skipped)  (0s)
+Shot 30/64: loss=0.8833  w=1(0.396) l=5(0.311)  mIoU=49.48  box=0.470  (eval skipped)  (0s)
+Shot 31/64: loss=0.7661  w=8(0.841) l=2(0.329)  mIoU=49.48  box=0.462  (eval skipped)  (0s)
+Shot 32/64: loss=0.8113  w=4(0.815) l=12(0.001)  mIoU=49.62  box=0.377  background (waterbody)=63.2 | human diver=68.9 | aquatic plants and sea-grass=24.1 | wrecks and ruins=61.5  (5s)
+Shot 33/64: loss=0.7854  w=0(0.978) l=11(0.000)  mIoU=49.62  box=0.048  (eval skipped)  (0s)
+Shot 34/64: loss=1.1859  w=11(0.372) l=2(0.036)  mIoU=49.62  box=0.086  (eval skipped)  (0s)
+Shot 35/64: SKIP[box_small_0.0192]  mIoU=49.62  (0s)
+Shot 36/64: loss=0.8406  w=4(0.625) l=12(0.002)  mIoU=49.75  box=0.102  background (waterbody)=63.3 | human diver=68.9 | aquatic plants and sea-grass=24.2 | wrecks and ruins=61.5  (5s)
+Shot 37/64: loss=1.2504  w=4(0.998) l=1(0.000)  mIoU=49.75  box=0.057  (eval skipped)  (0s)
+Shot 38/64: loss=0.9164  w=0(0.500) l=1(0.000)  mIoU=49.75  box=0.102  (eval skipped)  (0s)
+Shot 39/64: loss=0.9057  w=11(0.483) l=2(0.006)  mIoU=49.75  box=0.093  (eval skipped)  (0s)
+Shot 40/64: loss=1.1909  w=11(0.422) l=2(0.321)  mIoU=49.99  box=0.367  background (waterbody)=63.4 | human diver=68.9 | aquatic plants and sea-grass=24.3 | wrecks and ruins=61.6  (5s)
+Shot 41/64: loss=0.7563  w=12(0.300) l=4(0.300)  mIoU=49.99  box=0.089  (eval skipped)  (0s)
+Shot 42/64: loss=0.9755  w=4(0.410) l=2(0.012)  mIoU=49.99  box=0.288  (eval skipped)  (0s)
+Shot 43/64: loss=1.4887  w=4(0.662) l=0(0.275)  mIoU=49.99  box=0.064  (eval skipped)  (0s)
+Shot 44/64: loss=0.7823  w=6(0.418) l=11(0.363)  mIoU=50.00  box=0.058  background (waterbody)=64.0 | human diver=68.8 | aquatic plants and sea-grass=22.0 | wrecks and ruins=61.6  (5s)
+Shot 45/64: SKIP[tie_iou w=0(0.000) l=12(0.000)]  mIoU=50.00  (0s)
+Shot 46/64: loss=0.9562  w=4(1.000) l=0(0.000)  mIoU=50.00  box=0.070  (eval skipped)  (0s)
+Shot 47/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=50.00  (0s)
+Shot 48/64: SKIP[box_small_0.0076]  mIoU=49.96  (5s)
+Shot 49/64: loss=1.2304  w=11(0.231) l=0(0.013)  mIoU=49.96  box=0.042  (eval skipped)  (0s)
+Shot 50/64: loss=1.0391  w=6(0.516) l=1(0.000)  mIoU=49.96  box=0.050  (eval skipped)  (0s)
+Shot 51/64: loss=0.7337  w=4(0.386) l=12(0.245)  mIoU=49.96  box=0.154  (eval skipped)  (0s)
+Shot 52/64: SKIP[box_small_0.0099]  mIoU=49.82  (5s)
+Shot 53/64: loss=0.8572  w=11(0.782) l=6(0.190)  mIoU=49.82  box=0.056  (eval skipped)  (0s)
+Shot 54/64: loss=0.8068  w=4(0.637) l=12(0.007)  mIoU=49.82  box=0.046  (eval skipped)  (0s)
+Shot 55/64: loss=0.7451  w=0(1.000) l=11(0.000)  mIoU=49.82  box=0.052  (eval skipped)  (0s)
+Shot 56/64: loss=0.8156  w=0(0.762) l=12(0.000)  mIoU=49.40  box=0.039  background (waterbody)=63.6 | human diver=68.5 | aquatic plants and sea-grass=19.2 | wrecks and ruins=61.7  (5s)
+Shot 57/64: loss=0.7302  w=4(0.321) l=12(0.167)  mIoU=49.40  box=0.292  (eval skipped)  (0s)
+Shot 58/64: loss=0.9013  w=4(0.486) l=0(0.125)  mIoU=49.40  box=0.091  (eval skipped)  (0s)
+Shot 59/64: loss=0.8774  w=9(0.355) l=11(0.082)  mIoU=49.40  box=0.116  (eval skipped)  (0s)
+Shot 60/64: SKIP[tie_iou w=0(0.015) l=1(0.015)]  mIoU=49.41  (5s)
+Shot 61/64: loss=1.0608  w=12(0.280) l=4(0.137)  mIoU=49.41  box=0.140  (eval skipped)  (0s)
+Shot 62/64: SKIP[box_small_0.0150]  mIoU=49.41  (0s)
+Shot 63/64: loss=0.9947  w=4(0.997) l=0(0.000)  mIoU=49.41  box=0.053  (eval skipped)  (1s)
+Shot 64/64: SKIP[box_large_0.5546]  mIoU=49.38  (5s)
+
+======================================================================
+  Baseline: 48.54 → Peak: 50.00@shot44 → Final: 49.38 (Δ=+0.84)
+  Results: output/0425_san_v11_lr1e-4_full/suim/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

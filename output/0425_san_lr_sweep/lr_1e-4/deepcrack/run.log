@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: deepcrack  (C=2)
+Train pool: 300, Val: 237
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 3, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 19.60  (concrete or asphalt=34.8 | crack=4.4)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.7840  w=0(0.500) l=11(0.000)  mIoU=19.60  box=0.040  (eval skipped)  (0s)
+Shot 2/64: loss=0.7760  w=0(0.494) l=3(0.006)  mIoU=19.60  box=0.032  (eval skipped)  (0s)
+Shot 3/64: loss=0.7637  w=1(1.000) l=0(0.000)  mIoU=19.60  box=0.084  (eval skipped)  (0s)
+Shot 4/64: loss=0.6926  w=0(1.000) l=3(0.000)  mIoU=19.92  box=0.035  concrete or asphalt=35.5 | crack=4.4  (10s)
+Shot 5/64: loss=0.7502  w=1(0.497) l=2(0.003)  mIoU=19.92  box=0.234  (eval skipped)  (0s)
+Shot 6/64: loss=0.8640  w=1(0.163) l=0(0.000)  mIoU=19.92  box=0.049  (eval skipped)  (0s)
+Shot 7/64: loss=0.7225  w=0(0.426) l=7(0.074)  mIoU=19.92  box=0.054  (eval skipped)  (0s)
+Shot 8/64: loss=0.8713  w=1(0.497) l=0(0.003)  mIoU=20.07  box=0.042  concrete or asphalt=35.8 | crack=4.4  (9s)
+Shot 9/64: loss=0.7725  w=1(1.000) l=2(0.000)  mIoU=20.07  box=0.102  (eval skipped)  (0s)
+Shot 10/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=20.07  (0s)
+Shot 11/64: loss=0.6896  w=0(0.475) l=3(0.025)  mIoU=20.07  box=0.059  (eval skipped)  (0s)
+Shot 12/64: loss=0.7706  w=0(1.000) l=13(0.000)  mIoU=20.62  box=0.041  concrete or asphalt=36.9 | crack=4.4  (9s)
+Shot 13/64: loss=0.7674  w=0(0.475) l=11(0.025)  mIoU=20.62  box=0.274  (eval skipped)  (0s)
+Shot 14/64: loss=1.1207  w=1(0.019) l=0(0.016)  mIoU=20.62  box=0.055  (eval skipped)  (0s)
+Shot 15/64: loss=0.7729  w=0(0.479) l=11(0.021)  mIoU=20.62  box=0.040  (eval skipped)  (0s)
+Shot 16/64: loss=0.7505  w=0(1.000) l=2(0.000)  mIoU=20.94  box=0.033  concrete or asphalt=37.5 | crack=4.4  (9s)
+Shot 17/64: loss=0.7605  w=0(0.497) l=6(0.003)  mIoU=20.94  box=0.035  (eval skipped)  (0s)
+Shot 18/64: loss=0.8346  w=1(0.041) l=0(0.029)  mIoU=20.94  box=0.041  (eval skipped)  (0s)
+Shot 19/64: loss=0.7730  w=9(0.479) l=0(0.021)  mIoU=20.94  box=0.035  (eval skipped)  (0s)
+Shot 20/64: loss=0.7624  w=1(0.500) l=2(0.000)  mIoU=21.46  box=0.033  concrete or asphalt=38.5 | crack=4.4  (9s)
+Shot 21/64: loss=0.7739  w=0(0.495) l=11(0.005)  mIoU=21.46  box=0.333  (eval skipped)  (0s)
+Shot 22/64: loss=0.7690  w=0(1.000) l=3(0.000)  mIoU=21.46  box=0.057  (eval skipped)  (0s)
+Shot 23/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=21.46  (0s)
+Shot 24/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=21.84  (9s)
+Shot 25/64: loss=0.7757  w=0(1.000) l=13(0.000)  mIoU=21.84  box=0.305  (eval skipped)  (0s)
+Shot 26/64: loss=0.7583  w=1(0.484) l=3(0.016)  mIoU=21.84  box=0.038  (eval skipped)  (0s)
+Shot 27/64: loss=0.6880  w=1(0.498) l=0(0.002)  mIoU=21.84  box=0.058  (eval skipped)  (0s)
+Shot 28/64: loss=0.6817  w=1(0.485) l=0(0.015)  mIoU=22.48  box=0.059  concrete or asphalt=40.5 | crack=4.5  (9s)
+Shot 29/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=22.48  (0s)
+Shot 30/64: loss=0.7575  w=1(1.000) l=3(0.000)  mIoU=22.48  box=0.087  (eval skipped)  (0s)
+Shot 31/64: loss=0.7662  w=0(1.000) l=2(0.000)  mIoU=22.48  box=0.036  (eval skipped)  (0s)
+Shot 32/64: loss=0.7170  w=1(0.494) l=2(0.006)  mIoU=23.01  box=0.101  concrete or asphalt=41.6 | crack=4.5  (9s)
+Shot 33/64: loss=0.7506  w=9(1.000) l=0(0.000)  mIoU=23.01  box=0.030  (eval skipped)  (0s)
+Shot 34/64: loss=0.7514  w=0(0.450) l=2(0.050)  mIoU=23.01  box=0.073  (eval skipped)  (0s)
+Shot 35/64: loss=0.7362  w=1(0.478) l=2(0.022)  mIoU=23.01  box=0.075  (eval skipped)  (0s)
+Shot 36/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=23.82  (9s)
+Shot 37/64: loss=0.8136  w=1(1.000) l=0(0.000)  mIoU=23.82  box=0.030  (eval skipped)  (0s)
+Shot 38/64: SKIP[box_large_0.6325]  mIoU=23.82  (0s)
+Shot 39/64: loss=0.6725  w=0(1.000) l=3(0.000)  mIoU=23.82  box=0.059  (eval skipped)  (0s)
+Shot 40/64: loss=0.7233  w=9(0.050) l=0(0.013)  mIoU=24.75  box=0.122  concrete or asphalt=45.0 | crack=4.5  (9s)
+Shot 41/64: loss=0.7620  w=1(1.000) l=0(0.000)  mIoU=24.75  box=0.075  (eval skipped)  (0s)
+Shot 42/64: loss=0.6656  w=0(0.480) l=13(0.020)  mIoU=24.75  box=0.235  (eval skipped)  (0s)
+Shot 43/64: loss=0.7588  w=0(0.496) l=11(0.004)  mIoU=24.75  box=0.069  (eval skipped)  (0s)
+Shot 44/64: loss=0.7692  w=9(0.493) l=0(0.007)  mIoU=26.60  box=0.055  concrete or asphalt=48.9 | crack=4.3  (10s)
+Shot 45/64: loss=0.6611  w=0(0.479) l=13(0.021)  mIoU=26.60  box=0.189  (eval skipped)  (0s)
+Shot 46/64: loss=0.7118  w=1(0.493) l=0(0.007)  mIoU=26.60  box=0.193  (eval skipped)  (0s)
+Shot 47/64: loss=0.7811  w=1(0.016) l=0(0.003)  mIoU=26.60  box=0.179  (eval skipped)  (0s)
+Shot 48/64: loss=0.7206  w=9(1.000) l=0(0.000)  mIoU=28.28  box=0.035  concrete or asphalt=52.3 | crack=4.3  (10s)
+Shot 49/64: SKIP[box_small_0.0198]  mIoU=28.28  (0s)
+Shot 50/64: loss=0.6576  w=1(0.497) l=0(0.003)  mIoU=28.28  box=0.491  (eval skipped)  (0s)
+Shot 51/64: loss=0.7501  w=0(0.486) l=11(0.014)  mIoU=28.28  box=0.064  (eval skipped)  (0s)
+Shot 52/64: loss=0.7786  w=1(0.328) l=0(0.000)  mIoU=30.32  box=0.104  concrete or asphalt=56.2 | crack=4.5  (9s)
+Shot 53/64: loss=0.7075  w=0(1.000) l=2(0.000)  mIoU=30.32  box=0.043  (eval skipped)  (0s)
+Shot 54/64: loss=0.7501  w=9(0.521) l=0(0.016)  mIoU=30.32  box=0.053  (eval skipped)  (0s)
+Shot 55/64: SKIP[tie_iou w=0(0.000) l=1(0.000)]  mIoU=30.32  (0s)
+Shot 56/64: loss=0.7366  w=0(0.490) l=11(0.010)  mIoU=32.27  box=0.100  concrete or asphalt=60.4 | crack=4.2  (9s)
+Shot 57/64: loss=0.7433  w=0(0.492) l=2(0.008)  mIoU=32.27  box=0.086  (eval skipped)  (0s)
+Shot 58/64: loss=0.7035  w=1(0.493) l=2(0.007)  mIoU=32.27  box=0.041  (eval skipped)  (0s)
+Shot 59/64: loss=0.7673  w=0(0.474) l=11(0.026)  mIoU=32.27  box=0.084  (eval skipped)  (0s)
+Shot 60/64: loss=0.6516  w=9(1.000) l=0(0.000)  mIoU=33.26  box=0.086  concrete or asphalt=62.5 | crack=4.0  (9s)
+Shot 61/64: loss=0.6747  w=1(0.498) l=2(0.002)  mIoU=33.26  box=0.106  (eval skipped)  (0s)
+Shot 62/64: loss=0.7290  w=0(0.498) l=13(0.002)  mIoU=33.26  box=0.064  (eval skipped)  (0s)
+Shot 63/64: loss=0.7266  w=0(1.000) l=11(0.000)  mIoU=33.26  box=0.042  (eval skipped)  (0s)
+Shot 64/64: loss=0.7262  w=0(0.495) l=11(0.005)  mIoU=34.84  box=0.088  concrete or asphalt=65.6 | crack=4.1  (9s)
+
+======================================================================
+  Baseline: 19.60 → Peak: 34.84@shot64 → Final: 34.84 (Δ=+15.24)
+  Results: output/0425_san_lr_sweep/lr_1e-4/deepcrack/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

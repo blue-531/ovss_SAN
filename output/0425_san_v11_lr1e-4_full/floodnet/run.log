@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: floodnet  (C=10)
+Train pool: 17991, Val: 200
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 11, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 40.80  (background=0.0 | building-flooded=1.9 | building-non-flooded=42.5 | road-flooded=37.3 | road-non-flooded=67.4 | water=46.7...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.7231  w=3(0.622) l=2(0.370)  mIoU=40.80  box=0.100  (eval skipped)  (1s)
+Shot 2/64: loss=0.7437  w=0(0.490) l=12(0.080)  mIoU=40.80  box=0.029  (eval skipped)  (0s)
+Shot 3/64: loss=0.9060  w=3(0.672) l=1(0.224)  mIoU=40.80  box=0.180  (eval skipped)  (0s)
+Shot 4/64: loss=0.6931  w=1(0.857) l=4(0.653)  mIoU=40.80  box=0.074  background=0.0 | building-flooded=1.9 | building-non-flooded=42.5 | road-flooded=37.3  (12s)
+Shot 5/64: loss=0.7474  w=6(0.770) l=11(0.232)  mIoU=40.80  box=0.202  (eval skipped)  (0s)
+Shot 6/64: loss=0.7671  w=9(0.580) l=3(0.493)  mIoU=40.80  box=0.095  (eval skipped)  (0s)
+Shot 7/64: SKIP[box_large_0.5992]  mIoU=40.80  (0s)
+Shot 8/64: loss=0.7784  w=0(1.000) l=12(0.002)  mIoU=40.79  box=0.075  background=0.0 | building-flooded=1.8 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 9/64: SKIP[tie_iou w=8(0.000) l=13(0.000)]  mIoU=40.79  (0s)
+Shot 10/64: loss=0.6933  w=4(1.000) l=12(0.149)  mIoU=40.79  box=0.052  (eval skipped)  (0s)
+Shot 11/64: loss=0.7260  w=11(0.607) l=2(0.046)  mIoU=40.79  box=0.097  (eval skipped)  (0s)
+Shot 12/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.80  (12s)
+Shot 13/64: loss=0.6931  w=11(0.969) l=6(0.412)  mIoU=40.80  box=0.203  (eval skipped)  (0s)
+Shot 14/64: loss=0.9944  w=12(0.433) l=0(0.091)  mIoU=40.80  box=0.026  (eval skipped)  (0s)
+Shot 15/64: SKIP[tie_iou w=0(1.000) l=9(1.000)]  mIoU=40.80  (0s)
+Shot 16/64: loss=0.7590  w=12(0.835) l=7(0.733)  mIoU=40.78  box=0.289  background=0.0 | building-flooded=1.8 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 17/64: loss=0.7778  w=11(0.465) l=10(0.119)  mIoU=40.78  box=0.204  (eval skipped)  (0s)
+Shot 18/64: loss=0.6930  w=7(0.327) l=2(0.173)  mIoU=40.78  box=0.039  (eval skipped)  (0s)
+Shot 19/64: loss=0.7745  w=11(0.913) l=7(0.229)  mIoU=40.78  box=0.099  (eval skipped)  (0s)
+Shot 20/64: loss=0.6930  w=0(1.000) l=2(0.000)  mIoU=40.78  box=0.117  background=0.0 | building-flooded=1.8 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 21/64: loss=0.7047  w=1(0.357) l=13(0.314)  mIoU=40.78  box=0.144  (eval skipped)  (0s)
+Shot 22/64: loss=0.7327  w=8(0.827) l=4(0.821)  mIoU=40.78  box=0.242  (eval skipped)  (0s)
+Shot 23/64: loss=0.7122  w=12(0.544) l=10(0.413)  mIoU=40.78  box=0.108  (eval skipped)  (0s)
+Shot 24/64: loss=0.7913  w=0(0.298) l=3(0.000)  mIoU=40.78  box=0.094  background=0.0 | building-flooded=1.8 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 25/64: loss=0.7003  w=1(0.674) l=3(0.240)  mIoU=40.78  box=0.098  (eval skipped)  (0s)
+Shot 26/64: loss=0.7699  w=9(0.355) l=1(0.279)  mIoU=40.78  box=0.070  (eval skipped)  (0s)
+Shot 27/64: loss=0.7185  w=12(0.222) l=5(0.103)  mIoU=40.78  box=0.105  (eval skipped)  (0s)
+Shot 28/64: loss=0.6934  w=0(0.272) l=12(0.045)  mIoU=40.77  box=0.303  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 29/64: loss=0.7384  w=5(0.885) l=12(0.849)  mIoU=40.77  box=0.202  (eval skipped)  (0s)
+Shot 30/64: loss=0.7428  w=5(0.448) l=7(0.420)  mIoU=40.77  box=0.377  (eval skipped)  (0s)
+Shot 31/64: loss=0.6933  w=8(0.553) l=4(0.546)  mIoU=40.77  box=0.094  (eval skipped)  (0s)
+Shot 32/64: loss=0.7737  w=1(0.368) l=11(0.302)  mIoU=40.77  box=0.055  background=0.0 | building-flooded=1.7 | building-non-flooded=42.5 | road-flooded=37.3  (12s)
+Shot 33/64: loss=0.8337  w=3(0.388) l=9(0.000)  mIoU=40.77  box=0.083  (eval skipped)  (0s)
+Shot 34/64: loss=0.8106  w=3(0.728) l=6(0.172)  mIoU=40.77  box=0.223  (eval skipped)  (0s)
+Shot 35/64: loss=0.7330  w=7(1.000) l=11(0.287)  mIoU=40.77  box=0.049  (eval skipped)  (0s)
+Shot 36/64: loss=0.7048  w=8(0.298) l=13(0.138)  mIoU=40.76  box=0.055  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 37/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.76  (0s)
+Shot 38/64: loss=0.6938  w=0(0.186) l=11(0.000)  mIoU=40.76  box=0.063  (eval skipped)  (0s)
+Shot 39/64: loss=0.7661  w=4(0.404) l=12(0.371)  mIoU=40.76  box=0.173  (eval skipped)  (0s)
+Shot 40/64: loss=0.6993  w=10(0.904) l=12(0.834)  mIoU=40.75  box=0.094  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 41/64: loss=0.6934  w=0(1.000) l=2(0.000)  mIoU=40.75  box=0.036  (eval skipped)  (0s)
+Shot 42/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.75  (0s)
+Shot 43/64: loss=0.7172  w=5(0.901) l=13(0.424)  mIoU=40.75  box=0.216  (eval skipped)  (0s)
+Shot 44/64: loss=0.6991  w=4(0.580) l=6(0.257)  mIoU=40.75  box=0.464  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 45/64: SKIP[tie_iou w=0(1.000) l=5(1.000)]  mIoU=40.75  (0s)
+Shot 46/64: SKIP[tie_iou w=0(0.000) l=12(0.000)]  mIoU=40.75  (0s)
+Shot 47/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.75  (0s)
+Shot 48/64: loss=0.7556  w=12(0.843) l=7(0.543)  mIoU=40.75  box=0.036  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 49/64: loss=0.6931  w=0(1.000) l=2(0.000)  mIoU=40.75  box=0.055  (eval skipped)  (0s)
+Shot 50/64: SKIP[box_large_0.9294]  mIoU=40.75  (0s)
+Shot 51/64: loss=0.7131  w=3(0.926) l=2(0.460)  mIoU=40.75  box=0.388  (eval skipped)  (0s)
+Shot 52/64: loss=0.7195  w=8(0.369) l=13(0.354)  mIoU=40.75  box=0.110  background=0.0 | building-flooded=1.7 | building-non-flooded=42.4 | road-flooded=37.3  (12s)
+Shot 53/64: loss=0.6928  w=0(1.000) l=12(0.715)  mIoU=40.75  box=0.045  (eval skipped)  (0s)
+Shot 54/64: loss=0.7897  w=11(0.446) l=0(0.378)  mIoU=40.75  box=0.242  (eval skipped)  (0s)
+Shot 55/64: loss=0.7163  w=1(0.543) l=13(0.202)  mIoU=40.75  box=0.139  (eval skipped)  (0s)
+Shot 56/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.75  (12s)
+Shot 57/64: SKIP[tie_iou w=0(1.000) l=1(1.000)]  mIoU=40.75  (0s)
+Shot 58/64: loss=0.7368  w=9(0.262) l=4(0.173)  mIoU=40.75  box=0.082  (eval skipped)  (0s)
+Shot 59/64: loss=0.6937  w=7(0.683) l=12(0.672)  mIoU=40.75  box=0.313  (eval skipped)  (0s)
+Shot 60/64: loss=0.7246  w=12(0.712) l=11(0.362)  mIoU=40.75  box=0.042  background=0.0 | building-flooded=1.6 | building-non-flooded=42.3 | road-flooded=37.3  (12s)
+Shot 61/64: loss=0.7553  w=10(0.100) l=4(0.076)  mIoU=40.75  box=0.178  (eval skipped)  (0s)
+Shot 62/64: SKIP[box_large_0.5211]  mIoU=40.75  (0s)
+Shot 63/64: loss=0.7648  w=4(0.727) l=1(0.383)  mIoU=40.75  box=0.103  (eval skipped)  (1s)
+Shot 64/64: loss=0.7539  w=12(0.871) l=11(0.455)  mIoU=40.75  box=0.130  background=0.0 | building-flooded=1.6 | building-non-flooded=42.3 | road-flooded=37.3  (12s)
+
+======================================================================
+  Baseline: 40.80 → Peak: 40.80@shot0 → Final: 40.75 (Δ=-0.05)
+  Results: output/0425_san_v11_lr1e-4_full/floodnet/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

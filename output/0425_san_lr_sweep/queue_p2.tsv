@@ -1,0 +1,2 @@
+1e-4	atlantis	42	output/0425_san_lr_sweep/optimal_full/atlantis	atlantis_mess_test_sem_seg
+1e-4	cub_200	42	output/0425_san_lr_sweep/optimal_full/cub_200	cub_200_mess_test_sem_seg

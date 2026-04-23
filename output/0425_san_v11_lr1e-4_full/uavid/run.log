@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: uavid  (C=8)
+Train pool: 2400, Val: 200
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 9, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 42.36  (others=3.6 | building=87.5 | road=46.3 | tree=69.4 | grass=56.6 | moving car=36.6...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.0001
+======================================================================
+Shot 1/64: loss=0.7004  w=12(0.486) l=7(0.160)  mIoU=42.36  box=0.094  (eval skipped)  (0s)
+Shot 2/64: SKIP[tie_iou w=1(1.000) l=2(1.000)]  mIoU=42.36  (0s)
+Shot 3/64: loss=0.6931  w=3(0.136) l=1(0.116)  mIoU=42.36  box=0.048  (eval skipped)  (0s)
+Shot 4/64: loss=0.6931  w=5(0.188) l=4(0.102)  mIoU=42.35  box=0.107  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 5/64: loss=0.6931  w=4(0.375) l=1(0.071)  mIoU=42.35  box=0.043  (eval skipped)  (0s)
+Shot 6/64: loss=0.6941  w=11(0.414) l=7(0.348)  mIoU=42.35  box=0.131  (eval skipped)  (0s)
+Shot 7/64: loss=0.7278  w=8(0.255) l=4(0.140)  mIoU=42.35  box=0.140  (eval skipped)  (0s)
+Shot 8/64: loss=0.7468  w=5(0.367) l=2(0.324)  mIoU=42.34  box=0.065  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 9/64: SKIP[tie_iou w=0(0.431) l=10(0.431)]  mIoU=42.34  (0s)
+Shot 10/64: loss=0.7254  w=0(0.485) l=11(0.424)  mIoU=42.34  box=0.120  (eval skipped)  (0s)
+Shot 11/64: loss=0.7385  w=11(0.793) l=7(0.741)  mIoU=42.34  box=0.082  (eval skipped)  (0s)
+Shot 12/64: loss=0.6933  w=1(0.338) l=13(0.163)  mIoU=42.34  box=0.138  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 13/64: loss=0.8788  w=7(0.866) l=11(0.000)  mIoU=42.34  box=0.069  (eval skipped)  (0s)
+Shot 14/64: loss=0.6936  w=10(0.406) l=2(0.186)  mIoU=42.34  box=0.031  (eval skipped)  (0s)
+Shot 15/64: loss=0.7537  w=1(0.752) l=12(0.565)  mIoU=42.34  box=0.040  (eval skipped)  (0s)
+Shot 16/64: loss=0.7403  w=7(0.427) l=12(0.334)  mIoU=42.35  box=0.113  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 17/64: loss=0.6939  w=5(0.360) l=4(0.333)  mIoU=42.35  box=0.127  (eval skipped)  (0s)
+Shot 18/64: loss=0.7701  w=10(0.333) l=4(0.092)  mIoU=42.35  box=0.183  (eval skipped)  (0s)
+Shot 19/64: loss=0.7249  w=8(0.391) l=12(0.214)  mIoU=42.35  box=0.260  (eval skipped)  (0s)
+Shot 20/64: loss=0.7401  w=1(0.632) l=4(0.167)  mIoU=42.35  box=0.224  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 21/64: loss=0.6927  w=6(0.256) l=2(0.246)  mIoU=42.35  box=0.091  (eval skipped)  (0s)
+Shot 22/64: loss=0.6931  w=2(0.476) l=1(0.284)  mIoU=42.35  box=0.138  (eval skipped)  (0s)
+Shot 23/64: loss=0.7496  w=0(0.313) l=11(0.281)  mIoU=42.35  box=0.041  (eval skipped)  (0s)
+Shot 24/64: loss=0.7532  w=10(0.369) l=11(0.153)  mIoU=42.36  box=0.088  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 25/64: loss=0.7181  w=0(0.387) l=2(0.177)  mIoU=42.36  box=0.083  (eval skipped)  (0s)
+Shot 26/64: loss=0.9451  w=1(0.203) l=7(0.019)  mIoU=42.36  box=0.071  (eval skipped)  (0s)
+Shot 27/64: loss=0.7361  w=6(0.290) l=2(0.201)  mIoU=42.36  box=0.084  (eval skipped)  (0s)
+Shot 28/64: loss=0.6974  w=5(0.463) l=4(0.215)  mIoU=42.36  box=0.103  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 29/64: loss=0.7505  w=13(0.427) l=8(0.396)  mIoU=42.36  box=0.049  (eval skipped)  (0s)
+Shot 30/64: loss=0.6928  w=7(0.426) l=2(0.081)  mIoU=42.36  box=0.079  (eval skipped)  (0s)
+Shot 31/64: loss=0.6925  w=7(0.248) l=2(0.024)  mIoU=42.36  box=0.086  (eval skipped)  (0s)
+Shot 32/64: loss=0.7426  w=11(0.343) l=5(0.144)  mIoU=42.37  box=0.083  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 33/64: loss=0.7495  w=2(0.275) l=7(0.270)  mIoU=42.37  box=0.091  (eval skipped)  (0s)
+Shot 34/64: loss=0.7488  w=11(0.318) l=7(0.281)  mIoU=42.37  box=0.038  (eval skipped)  (0s)
+Shot 35/64: loss=0.6929  w=4(0.246) l=12(0.020)  mIoU=42.37  box=0.144  (eval skipped)  (0s)
+Shot 36/64: loss=0.7282  w=2(0.427) l=5(0.283)  mIoU=42.37  box=0.058  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 37/64: loss=0.6965  w=1(0.498) l=13(0.461)  mIoU=42.37  box=0.141  (eval skipped)  (0s)
+Shot 38/64: SKIP[box_small_0.0190]  mIoU=42.37  (0s)
+Shot 39/64: loss=0.6930  w=7(0.568) l=3(0.101)  mIoU=42.37  box=0.053  (eval skipped)  (0s)
+Shot 40/64: loss=0.6925  w=3(1.000) l=2(0.000)  mIoU=42.37  box=0.144  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 41/64: loss=0.7493  w=10(0.314) l=4(0.259)  mIoU=42.37  box=0.058  (eval skipped)  (0s)
+Shot 42/64: loss=0.7967  w=7(0.371) l=2(0.088)  mIoU=42.37  box=0.055  (eval skipped)  (0s)
+Shot 43/64: loss=0.7291  w=1(0.473) l=7(0.247)  mIoU=42.37  box=0.023  (eval skipped)  (0s)
+Shot 44/64: loss=0.6925  w=0(1.000) l=2(0.000)  mIoU=42.38  box=0.045  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 45/64: loss=0.7232  w=2(0.295) l=4(0.271)  mIoU=42.38  box=0.040  (eval skipped)  (0s)
+Shot 46/64: loss=0.7500  w=10(0.254) l=11(0.125)  mIoU=42.38  box=0.027  (eval skipped)  (0s)
+Shot 47/64: loss=0.6928  w=10(0.476) l=2(0.394)  mIoU=42.38  box=0.045  (eval skipped)  (0s)
+Shot 48/64: loss=0.7249  w=5(0.212) l=2(0.010)  mIoU=42.38  box=0.035  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 49/64: loss=0.7326  w=10(0.092) l=4(0.000)  mIoU=42.38  box=0.022  (eval skipped)  (0s)
+Shot 50/64: SKIP[box_small_0.0189]  mIoU=42.38  (0s)
+Shot 51/64: loss=0.6924  w=1(0.588) l=11(0.516)  mIoU=42.38  box=0.104  (eval skipped)  (0s)
+Shot 52/64: loss=0.7468  w=8(0.350) l=4(0.327)  mIoU=42.39  box=0.169  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 53/64: loss=0.6936  w=1(0.647) l=4(0.485)  mIoU=42.39  box=0.152  (eval skipped)  (0s)
+Shot 54/64: loss=0.7132  w=1(0.253) l=4(0.000)  mIoU=42.39  box=0.036  (eval skipped)  (0s)
+Shot 55/64: loss=0.8122  w=12(0.293) l=1(0.045)  mIoU=42.39  box=0.087  (eval skipped)  (0s)
+Shot 56/64: loss=0.7120  w=10(0.424) l=11(0.275)  mIoU=42.40  box=0.022  others=3.6 | building=87.5 | road=46.3 | tree=69.4  (14s)
+Shot 57/64: loss=0.7243  w=10(0.398) l=2(0.194)  mIoU=42.40  box=0.091  (eval skipped)  (0s)
+Shot 58/64: loss=0.7062  w=1(0.233) l=13(0.096)  mIoU=42.40  box=0.056  (eval skipped)  (0s)
+Shot 59/64: loss=0.6935  w=1(0.422) l=12(0.221)  mIoU=42.40  box=0.087  (eval skipped)  (0s)
+Shot 60/64: SKIP[tie_iou w=1(0.499) l=2(0.499)]  mIoU=42.41  (13s)
+Shot 61/64: loss=0.7255  w=10(0.374) l=4(0.308)  mIoU=42.41  box=0.075  (eval skipped)  (0s)
+Shot 62/64: loss=0.7314  w=8(0.271) l=4(0.156)  mIoU=42.41  box=0.026  (eval skipped)  (0s)
+Shot 63/64: loss=0.7162  w=7(0.455) l=11(0.299)  mIoU=42.41  box=0.024  (eval skipped)  (0s)
+Shot 64/64: loss=0.6913  w=6(0.747) l=13(0.498)  mIoU=42.42  box=0.142  others=3.6 | building=87.5 | road=46.2 | tree=69.4  (13s)
+
+======================================================================
+  Baseline: 42.36 → Peak: 42.42@shot64 → Final: 42.42 (Δ=+0.06)
+  Results: output/0425_san_v11_lr1e-4_full/uavid/san_v11_shots64_q0.95_lr0.0001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

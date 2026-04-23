@@ -1,58 +1,65 @@
-# output dir
-output
-instant_test_output
-inference_test_output
+# ============================================================
+# Heavy model weights / binary artifacts
+# ============================================================
+*.pth
+*.pt
+*.pkl
+*.npy
+*.bin
+*.safetensors
+*.ts
+model_ts*.txt
 
-
-*.json
-*.diff
-*.jpg
-!/projects/DensePose/doc/images/*.jpg
-!docs/static/images/*.jpg
-# compilation and distribution
-__pycache__
-_ext
+# ============================================================
+# Python build artifacts
+# ============================================================
+__pycache__/
 *.pyc
+*.pyo
 *.pyd
 *.so
 *.dll
+_ext
 *.egg-info/
 build/
 dist/
 wheels/
 
-# pytorch/python/numpy formats
-*.pth
-*.pkl
-*.npy
-*.ts
-model_ts*.txt
-
-# ipython/jupyter notebooks
+# ============================================================
+# Jupyter
+# ============================================================
 *.ipynb
 **/.ipynb_checkpoints/
 
-# Editor temporaries
+# ============================================================
+# Editor / IDE
+# ============================================================
+.idea/
+.vscode/
+_darcs
 *.swn
 *.swo
 *.swp
 *~
-
-# editor settings
-.idea
-.vscode
-_darcs
-
-# project dirs
-/detectron2/model_zoo/configs
-/datasets/*
-!/datasets/*.*
-/projects/*/datasets
-/models
-/snippet
-
 .history
 .env
 
-wandb
-amlt
+# ============================================================
+# Experiment tracking / misc
+# ============================================================
+wandb/
+amlt/
+
+# ============================================================
+# Project-specific
+# ============================================================
+instant_test_output/
+inference_test_output/
+
+# Datasets — scripts only, no raw data
+/datasets/*
+!/datasets/*.py
+!/datasets/mess/
+/projects/*/datasets
+/models
+/snippet

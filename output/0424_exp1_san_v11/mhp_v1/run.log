@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: mhp_v1  (C=19)
+Train pool: 3000, Val: 200
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 20, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 9.65  (others=67.4 | hat=15.4 | hair=0.0 | sunglasses=0.2 | upper clothes=1.8 | skirt=1.7...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.001
+======================================================================
+Shot 1/64: SKIP[box_small_0.0099]  mIoU=9.65  (0s)
+Shot 2/64: loss=0.6931  w=11(0.190) l=0(0.116)  mIoU=9.65  box=0.040  (eval skipped)  (0s)
+Shot 3/64: loss=0.6924  w=0(0.163) l=2(0.009)  mIoU=9.65  box=0.031  (eval skipped)  (1s)
+Shot 4/64: loss=0.7799  w=2(0.286) l=6(0.053)  mIoU=9.63  box=0.091  others=66.4 | hat=15.2 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 5/64: loss=0.6921  w=0(0.011) l=2(0.005)  mIoU=9.63  box=0.051  (eval skipped)  (0s)
+Shot 6/64: loss=0.6902  w=0(0.055) l=2(0.000)  mIoU=9.63  box=0.045  (eval skipped)  (0s)
+Shot 7/64: loss=0.6914  w=7(0.295) l=13(0.000)  mIoU=9.63  box=0.036  (eval skipped)  (1s)
+Shot 8/64: loss=0.7095  w=0(0.005) l=3(0.000)  mIoU=9.74  box=0.038  others=65.8 | hat=14.5 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 9/64: loss=0.6930  w=0(0.064) l=3(0.000)  mIoU=9.74  box=0.191  (eval skipped)  (0s)
+Shot 10/64: loss=0.6869  w=0(0.174) l=2(0.000)  mIoU=9.74  box=0.039  (eval skipped)  (0s)
+Shot 11/64: loss=0.6722  w=1(0.114) l=2(0.006)  mIoU=9.74  box=0.041  (eval skipped)  (0s)
+Shot 12/64: loss=0.6820  w=0(0.103) l=2(0.000)  mIoU=9.72  box=0.036  others=64.8 | hat=14.3 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 13/64: loss=0.6914  w=8(0.034) l=2(0.010)  mIoU=9.72  box=0.101  (eval skipped)  (1s)
+Shot 14/64: loss=0.6763  w=0(0.006) l=2(0.000)  mIoU=9.72  box=0.042  (eval skipped)  (0s)
+Shot 15/64: loss=0.6794  w=1(0.050) l=2(0.002)  mIoU=9.72  box=0.098  (eval skipped)  (0s)
+Shot 16/64: SKIP[tie_iou w=0(0.000) l=2(0.000)]  mIoU=9.78  (13s)
+Shot 17/64: loss=0.6926  w=13(0.003) l=3(0.000)  mIoU=9.78  box=0.045  (eval skipped)  (0s)
+Shot 18/64: loss=0.6662  w=0(0.044) l=3(0.013)  mIoU=9.78  box=0.112  (eval skipped)  (1s)
+Shot 19/64: loss=0.7037  w=0(0.027) l=3(0.000)  mIoU=9.78  box=0.072  (eval skipped)  (0s)
+Shot 20/64: loss=0.6630  w=0(0.007) l=2(0.003)  mIoU=10.24  box=0.055  others=66.6 | hat=14.6 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 21/64: SKIP[box_small_0.0187]  mIoU=10.24  (0s)
+Shot 22/64: loss=0.7142  w=10(0.119) l=2(0.089)  mIoU=10.24  box=0.135  (eval skipped)  (1s)
+Shot 23/64: loss=0.7033  w=7(0.574) l=2(0.000)  mIoU=10.24  box=0.086  (eval skipped)  (1s)
+Shot 24/64: loss=0.6629  w=1(0.168) l=2(0.018)  mIoU=10.36  box=0.035  others=67.0 | hat=14.7 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 25/64: loss=0.6798  w=0(0.021) l=3(0.003)  mIoU=10.36  box=0.075  (eval skipped)  (1s)
+Shot 26/64: loss=0.6896  w=0(0.002) l=2(0.000)  mIoU=10.36  box=0.043  (eval skipped)  (0s)
+Shot 27/64: loss=0.6504  w=0(0.117) l=2(0.000)  mIoU=10.36  box=0.096  (eval skipped)  (0s)
+Shot 28/64: loss=0.7869  w=10(0.060) l=13(0.056)  mIoU=10.60  box=0.070  others=67.1 | hat=14.8 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 29/64: loss=0.6849  w=0(0.071) l=11(0.037)  mIoU=10.60  box=0.032  (eval skipped)  (0s)
+Shot 30/64: loss=0.6824  w=0(0.114) l=11(0.000)  mIoU=10.60  box=0.041  (eval skipped)  (0s)
+Shot 31/64: SKIP[box_small_0.0146]  mIoU=10.60  (0s)
+Shot 32/64: loss=0.6649  w=1(0.201) l=3(0.024)  mIoU=10.42  box=0.050  others=66.3 | hat=15.1 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 33/64: loss=0.6552  w=0(0.029) l=2(0.000)  mIoU=10.42  box=0.044  (eval skipped)  (0s)
+Shot 34/64: loss=0.7240  w=2(0.183) l=6(0.026)  mIoU=10.42  box=0.072  (eval skipped)  (1s)
+Shot 35/64: loss=0.7390  w=0(0.163) l=3(0.000)  mIoU=10.42  box=0.071  (eval skipped)  (0s)
+Shot 36/64: loss=0.6220  w=1(0.043) l=3(0.008)  mIoU=10.38  box=0.044  others=66.9 | hat=15.6 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 37/64: SKIP[tie_iou w=2(0.000) l=11(0.000)]  mIoU=10.38  (0s)
+Shot 38/64: loss=0.6520  w=6(0.145) l=2(0.021)  mIoU=10.38  box=0.063  (eval skipped)  (1s)
+Shot 39/64: loss=0.6636  w=9(0.008) l=2(0.001)  mIoU=10.38  box=0.138  (eval skipped)  (0s)
+Shot 40/64: loss=0.7003  w=4(0.054) l=1(0.054)  mIoU=10.57  box=0.043  others=67.6 | hat=15.9 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 41/64: loss=0.7191  w=2(0.009) l=6(0.007)  mIoU=10.57  box=0.056  (eval skipped)  (1s)
+Shot 42/64: loss=0.7033  w=10(0.418) l=2(0.000)  mIoU=10.57  box=0.033  (eval skipped)  (1s)
+Shot 43/64: loss=0.7560  w=0(0.093) l=13(0.080)  mIoU=10.57  box=0.063  (eval skipped)  (0s)
+Shot 44/64: loss=0.7618  w=2(0.005) l=13(0.000)  mIoU=10.80  box=0.090  others=67.8 | hat=15.9 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 45/64: loss=0.6400  w=4(0.086) l=2(0.000)  mIoU=10.80  box=0.065  (eval skipped)  (1s)
+Shot 46/64: loss=0.6145  w=4(0.045) l=2(0.041)  mIoU=10.80  box=0.035  (eval skipped)  (0s)
+Shot 47/64: loss=0.7078  w=0(0.324) l=11(0.000)  mIoU=10.80  box=0.061  (eval skipped)  (1s)
+Shot 48/64: loss=0.6233  w=0(0.351) l=12(0.000)  mIoU=10.98  box=0.033  others=68.3 | hat=15.5 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 49/64: loss=0.7122  w=0(0.025) l=3(0.002)  mIoU=10.98  box=0.135  (eval skipped)  (1s)
+Shot 50/64: loss=1.0162  w=3(0.015) l=1(0.000)  mIoU=10.98  box=0.084  (eval skipped)  (0s)
+Shot 51/64: loss=0.6688  w=0(0.051) l=13(0.011)  mIoU=10.98  box=0.060  (eval skipped)  (0s)
+Shot 52/64: loss=0.6744  w=0(0.021) l=2(0.000)  mIoU=11.17  box=0.061  others=68.7 | hat=14.5 | hair=0.0 | sunglasses=0.2  (13s)
+Shot 53/64: loss=0.6791  w=0(0.107) l=2(0.000)  mIoU=11.17  box=0.062  (eval skipped)  (1s)
+Shot 54/64: loss=0.5994  w=0(0.046) l=2(0.000)  mIoU=11.17  box=0.040  (eval skipped)  (0s)
+Shot 55/64: loss=0.6229  w=0(0.053) l=11(0.000)  mIoU=11.17  box=0.049  (eval skipped)  (0s)
+Shot 56/64: loss=0.6018  w=0(0.169) l=11(0.000)  mIoU=10.84  box=0.035  others=68.7 | hat=13.0 | hair=0.0 | sunglasses=0.2  (14s)
+Shot 57/64: loss=0.6272  w=0(0.032) l=2(0.012)  mIoU=10.84  box=0.036  (eval skipped)  (0s)
+Shot 58/64: loss=0.6266  w=1(0.103) l=2(0.017)  mIoU=10.84  box=0.055  (eval skipped)  (0s)
+Shot 59/64: loss=0.6778  w=0(0.042) l=11(0.000)  mIoU=10.84  box=0.107  (eval skipped)  (0s)
+Shot 60/64: loss=0.6709  w=0(0.001) l=2(0.000)  mIoU=10.29  box=0.038  others=69.5 | hat=6.6 | hair=0.0 | sunglasses=0.0  (13s)
+Shot 61/64: loss=0.6675  w=4(0.015) l=2(0.008)  mIoU=10.29  box=0.156  (eval skipped)  (0s)
+Shot 62/64: loss=0.6549  w=0(0.020) l=3(0.000)  mIoU=10.29  box=0.036  (eval skipped)  (0s)
+Shot 63/64: loss=0.6278  w=0(0.016) l=2(0.000)  mIoU=10.29  box=0.121  (eval skipped)  (1s)
+Shot 64/64: SKIP[box_small_0.0192]  mIoU=9.09  (13s)
+
+======================================================================
+  Baseline: 9.65 → Peak: 11.17@shot52 → Final: 9.09 (Δ=-0.56)
+  Results: output/0424_exp1_san_v11/mhp_v1/san_v11_shots64_q0.95_lr0.001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

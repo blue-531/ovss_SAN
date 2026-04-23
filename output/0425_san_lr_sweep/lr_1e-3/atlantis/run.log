@@ -1,0 +1,92 @@
+/home/stk14570/anaconda3/envs/san/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Loading config configs/Base-coco-stuff-164K-171.yaml with yaml.unsafe_load. Your machine may be at risk if the file contains malicious content.
+WARNING:timm.models._builder:No pretrained configuration specified for vit_tiny_patch16_224_in21k model. Using a default. Please add a config to the model pretrained_cfg registry or pass explicitly.
+/home/stk14570/OVSS/jhk/OVSS/SAN/san/model/side_adapter/timm_wrapper.py:24: UserWarning: Unused kwargs are provided:{'dynamic_img_pad': False, 'device': None, 'dtype': None}.
+  warnings.warn(f"Unused kwargs are provided:{kwargs}.")
+
+[mess_registry] skip 'udd5' — root not found: /home/stk14570/OVSS/jhk/OVSS/CAT-Seg/datasets/UDD/UDD5
+Building SAN (SAN)...
+LoRA: rank=4, layers=4 (on rec_head), params=65536
+Dataset: atlantis  (C=56)
+Train pool: 3363, Val: 200
+Precomputing per-template classifiers (K=14)...
+  per-template classifier shape: [14, 57, 768]
+Support: 64 shots (seed=42)
+
+Evaluating baseline (LoRA disabled)...
+Baseline mIoU: 38.96  (bicycle=74.2 | boat=65.7 | breakwater=50.1 | bridge=46.7 | building=60.2 | bus=0.0...)
+
+======================================================================
+  SAN-v11 D-DPO: 64 shots, β=0.1, lr=0.001
+======================================================================
+Shot 1/64: loss=0.8923  w=1(0.144) l=2(0.014)  mIoU=38.96  box=0.040  (eval skipped)  (1s)
+Shot 2/64: loss=0.8243  w=4(0.230) l=10(0.220)  mIoU=38.96  box=0.159  (eval skipped)  (1s)
+Shot 3/64: loss=0.7716  w=10(0.580) l=13(0.309)  mIoU=38.96  box=0.086  (eval skipped)  (1s)
+Shot 4/64: loss=0.7847  w=11(0.142) l=9(0.000)  mIoU=38.99  box=0.114  bicycle=74.1 | boat=65.6 | breakwater=50.1 | bridge=47.0  (12s)
+Shot 5/64: loss=0.7734  w=4(0.331) l=11(0.049)  mIoU=38.99  box=0.138  (eval skipped)  (1s)
+Shot 6/64: loss=0.6920  w=0(0.748) l=11(0.723)  mIoU=38.99  box=0.063  (eval skipped)  (0s)
+Shot 7/64: loss=0.7138  w=1(0.745) l=4(0.541)  mIoU=38.99  box=0.110  (eval skipped)  (1s)
+Shot 8/64: loss=0.7430  w=1(0.351) l=4(0.000)  mIoU=39.06  box=0.190  bicycle=74.0 | boat=65.6 | breakwater=50.1 | bridge=47.2  (12s)
+Shot 9/64: loss=0.7955  w=2(0.448) l=5(0.214)  mIoU=39.06  box=0.128  (eval skipped)  (1s)
+Shot 10/64: loss=1.0389  w=5(0.225) l=0(0.017)  mIoU=39.06  box=0.075  (eval skipped)  (1s)
+Shot 11/64: loss=1.0329  w=6(0.415) l=1(0.390)  mIoU=39.06  box=0.298  (eval skipped)  (1s)
+Shot 12/64: loss=0.6892  w=5(0.441) l=2(0.374)  mIoU=39.24  box=0.090  bicycle=73.6 | boat=65.5 | breakwater=50.1 | bridge=47.5  (12s)
+Shot 13/64: loss=0.7489  w=2(0.479) l=6(0.468)  mIoU=39.24  box=0.040  (eval skipped)  (1s)
+Shot 14/64: loss=0.7249  w=1(0.687) l=5(0.173)  mIoU=39.24  box=0.107  (eval skipped)  (1s)
+Shot 15/64: loss=0.7753  w=1(0.786) l=6(0.752)  mIoU=39.24  box=0.251  (eval skipped)  (1s)
+Shot 16/64: SKIP[tie_iou w=0(0.000) l=5(0.000)]  mIoU=39.49  (13s)
+Shot 17/64: loss=0.7319  w=8(0.274) l=7(0.134)  mIoU=39.49  box=0.060  (eval skipped)  (1s)
+Shot 18/64: loss=0.7612  w=2(0.405) l=6(0.279)  mIoU=39.49  box=0.065  (eval skipped)  (1s)
+Shot 19/64: loss=0.7280  w=6(0.349) l=3(0.000)  mIoU=39.49  box=0.115  (eval skipped)  (1s)
+Shot 20/64: loss=0.7476  w=10(0.097) l=4(0.037)  mIoU=38.99  box=0.389  bicycle=73.2 | boat=65.4 | breakwater=50.1 | bridge=48.3  (12s)
+Shot 21/64: SKIP[tie_iou w=0(0.000) l=3(0.000)]  mIoU=38.99  (0s)
+Shot 22/64: loss=0.6954  w=0(0.457) l=11(0.000)  mIoU=38.99  box=0.046  (eval skipped)  (1s)
+Shot 23/64: loss=0.7056  w=10(0.380) l=1(0.358)  mIoU=38.99  box=0.038  (eval skipped)  (1s)
+Shot 24/64: loss=0.7577  w=13(0.380) l=9(0.355)  mIoU=38.80  box=0.142  bicycle=73.1 | boat=65.4 | breakwater=50.0 | bridge=48.5  (12s)
+Shot 25/64: loss=0.7773  w=3(0.220) l=11(0.073)  mIoU=38.80  box=0.142  (eval skipped)  (1s)
+Shot 26/64: loss=0.7278  w=10(0.556) l=2(0.256)  mIoU=38.80  box=0.102  (eval skipped)  (1s)
+Shot 27/64: loss=0.7159  w=0(0.090) l=2(0.000)  mIoU=38.80  box=0.081  (eval skipped)  (1s)
+Shot 28/64: loss=0.7454  w=10(0.403) l=11(0.134)  mIoU=38.22  box=0.105  bicycle=72.9 | boat=65.4 | breakwater=50.1 | bridge=49.2  (12s)
+Shot 29/64: loss=0.7602  w=13(0.387) l=0(0.083)  mIoU=38.22  box=0.164  (eval skipped)  (1s)
+Shot 30/64: loss=0.7466  w=2(0.308) l=7(0.110)  mIoU=38.22  box=0.081  (eval skipped)  (1s)
+Shot 31/64: loss=0.7260  w=2(0.196) l=6(0.149)  mIoU=38.22  box=0.094  (eval skipped)  (1s)
+Shot 32/64: loss=0.7228  w=5(0.323) l=4(0.134)  mIoU=38.18  box=0.236  bicycle=72.7 | boat=65.3 | breakwater=49.9 | bridge=49.4  (12s)
+Shot 33/64: loss=0.7006  w=11(0.424) l=10(0.211)  mIoU=38.18  box=0.126  (eval skipped)  (1s)
+Shot 34/64: SKIP[tie_iou w=3(0.000) l=4(0.000)]  mIoU=38.18  (0s)
+Shot 35/64: loss=0.7601  w=9(0.167) l=11(0.103)  mIoU=38.18  box=0.110  (eval skipped)  (1s)
+Shot 36/64: loss=0.7727  w=0(0.493) l=4(0.000)  mIoU=38.30  box=0.054  bicycle=72.7 | boat=65.4 | breakwater=49.7 | bridge=49.4  (12s)
+Shot 37/64: loss=0.7650  w=6(0.299) l=2(0.000)  mIoU=38.30  box=0.106  (eval skipped)  (0s)
+Shot 38/64: loss=0.7190  w=1(0.488) l=3(0.353)  mIoU=38.30  box=0.027  (eval skipped)  (1s)
+Shot 39/64: loss=0.7237  w=5(0.159) l=4(0.027)  mIoU=38.30  box=0.072  (eval skipped)  (1s)
+Shot 40/64: loss=0.6976  w=5(0.889) l=7(0.597)  mIoU=38.47  box=0.226  bicycle=72.8 | boat=65.3 | breakwater=49.8 | bridge=49.3  (12s)
+Shot 41/64: loss=0.7145  w=8(0.481) l=13(0.459)  mIoU=38.47  box=0.093  (eval skipped)  (1s)
+Shot 42/64: loss=0.7515  w=13(0.239) l=6(0.159)  mIoU=38.47  box=0.293  (eval skipped)  (1s)
+Shot 43/64: loss=0.7286  w=7(0.237) l=6(0.136)  mIoU=38.47  box=0.100  (eval skipped)  (1s)
+Shot 44/64: loss=0.7078  w=7(0.806) l=8(0.745)  mIoU=38.54  box=0.200  bicycle=72.8 | boat=65.3 | breakwater=49.9 | bridge=49.1  (12s)
+Shot 45/64: loss=0.6752  w=5(0.699) l=2(0.452)  mIoU=38.54  box=0.073  (eval skipped)  (1s)
+Shot 46/64: loss=0.8835  w=4(0.318) l=1(0.265)  mIoU=38.54  box=0.114  (eval skipped)  (1s)
+Shot 47/64: loss=0.7286  w=7(0.109) l=5(0.000)  mIoU=38.54  box=0.107  (eval skipped)  (1s)
+Shot 48/64: loss=0.6958  w=4(0.659) l=3(0.000)  mIoU=38.59  box=0.078  bicycle=72.8 | boat=65.3 | breakwater=50.0 | bridge=49.0  (13s)
+Shot 49/64: loss=0.7332  w=1(0.182) l=7(0.061)  mIoU=38.59  box=0.148  (eval skipped)  (1s)
+Shot 50/64: loss=0.6967  w=1(0.441) l=4(0.176)  mIoU=38.59  box=0.054  (eval skipped)  (1s)
+Shot 51/64: loss=0.7599  w=13(0.279) l=3(0.271)  mIoU=38.59  box=0.221  (eval skipped)  (1s)
+Shot 52/64: loss=0.7296  w=12(0.174) l=3(0.112)  mIoU=38.68  box=0.206  bicycle=72.8 | boat=65.4 | breakwater=50.1 | bridge=49.1  (12s)
+Shot 53/64: loss=0.7949  w=3(0.293) l=5(0.259)  mIoU=38.68  box=0.165  (eval skipped)  (1s)
+Shot 54/64: loss=0.7872  w=2(0.123) l=6(0.119)  mIoU=38.68  box=0.112  (eval skipped)  (1s)
+Shot 55/64: loss=0.7291  w=6(0.300) l=8(0.140)  mIoU=38.68  box=0.114  (eval skipped)  (1s)
+Shot 56/64: loss=0.7032  w=8(0.437) l=3(0.229)  mIoU=39.73  box=0.148  bicycle=73.1 | boat=65.4 | breakwater=50.1 | bridge=48.3  (12s)
+Shot 57/64: loss=0.7136  w=7(0.455) l=2(0.325)  mIoU=39.73  box=0.042  (eval skipped)  (1s)
+Shot 58/64: loss=0.7102  w=1(0.532) l=11(0.179)  mIoU=39.73  box=0.166  (eval skipped)  (1s)
+Shot 59/64: loss=0.6889  w=6(1.000) l=4(0.000)  mIoU=39.73  box=0.055  (eval skipped)  (1s)
+Shot 60/64: loss=0.7039  w=3(0.209) l=5(0.202)  mIoU=39.68  box=0.228  bicycle=73.1 | boat=65.5 | breakwater=50.0 | bridge=48.0  (12s)
+Shot 61/64: loss=0.7819  w=12(0.213) l=1(0.097)  mIoU=39.68  box=0.121  (eval skipped)  (0s)
+Shot 62/64: loss=0.7549  w=2(1.000) l=13(0.000)  mIoU=39.68  box=0.068  (eval skipped)  (1s)
+Shot 63/64: loss=0.7628  w=10(0.182) l=3(0.005)  mIoU=39.68  box=0.065  (eval skipped)  (1s)
+Shot 64/64: SKIP[tie_iou w=3(0.000) l=5(0.000)]  mIoU=39.01  (12s)
+
+======================================================================
+  Baseline: 38.96 → Peak: 39.73@shot56 → Final: 39.01 (Δ=+0.05)
+  Results: output/0425_san_lr_sweep/lr_1e-3/atlantis/san_v11_shots64_q0.95_lr0.001_lora-r4L4_seed42_pres-loser-w0.1-tau0.8.json
+======================================================================
+

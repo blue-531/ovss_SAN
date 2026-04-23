@@ -1,0 +1,195 @@
+{
+  "args": {
+    "dataset": "chase_db1",
+    "val_dataset": "chase_db1_mess_test_sem_seg",
+    "n_shots": 8,
+    "eval_interval": 4,
+    "seed": 42,
+    "batch_size": 1,
+    "weight_decay": 0.0001,
+    "config": "configs/san_clip_vit_large_res4_coco.yaml",
+    "weights": "checkpoints/san_vit_large_14.pth",
+    "lora_rank": 4,
+    "lora_alpha": 1.0,
+    "lora_layers": 4,
+    "lora_lr": 0.0001,
+    "beta": 0.1,
+    "preserve_weight": 0.1,
+    "preserve_target": "loser",
+    "preserve_confidence": 0.8,
+    "conf_q": 0.95,
+    "box_min_area": 0.02,
+    "box_max_area": 0.5,
+    "box_pad": 4,
+    "winner_iou_threshold": 0.0,
+    "output_dir": "output/0425_san_v11_lr1e-4_full/chase_db1"
+  },
+  "lora_params": 65536,
+  "lora_norm": 3.26277,
+  "baseline_miou": 4.4014,
+  "results": [
+    {
+      "shot": 0,
+      "val_miou": 4.4,
+      "per_class_iou": [
+        2.04,
+        6.77
+      ],
+      "loss": null
+    },
+    {
+      "shot": 1,
+      "val_miou": 4.4,
+      "per_class_iou": [
+        2.04,
+        6.77
+      ],
+      "loss": 0.7555,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.056,
+      "loser_iou": 0.0109,
+      "box_area_ratio": 0.0557,
+      "loss_preserve": 0.623,
+      "preserve_n_pix": 324449
+    },
+    {
+      "shot": 2,
+      "val_miou": 4.4,
+      "per_class_iou": [
+        2.04,
+        6.77
+      ],
+      "loss": 0.7716,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.1485,
+      "loser_iou": 0.0251,
+      "box_area_ratio": 0.3795,
+      "loss_preserve": 0.7848,
+      "preserve_n_pix": 207471
+    },
+    {
+      "shot": 3,
+      "val_miou": 4.4,
+      "per_class_iou": [
+        2.04,
+        6.77
+      ],
+      "loss": 0.7344,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.0781,
+      "loser_iou": 0.0266,
+      "box_area_ratio": 0.15,
+      "loss_preserve": 0.4141,
+      "preserve_n_pix": 276669
+    },
+    {
+      "shot": 4,
+      "val_miou": 4.41,
+      "per_class_iou": [
+        2.06,
+        6.77
+      ],
+      "loss": null,
+      "skipped": true,
+      "skip_reason": "box_large_0.9732",
+      "box_area_ratio": 0.9732,
+      "loss_preserve": 0.0,
+      "preserve_n_pix": 0
+    },
+    {
+      "shot": 5,
+      "val_miou": 4.41,
+      "per_class_iou": [
+        2.06,
+        6.77
+      ],
+      "loss": 0.7574,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.1643,
+      "loser_iou": 0.0382,
+      "box_area_ratio": 0.4613,
+      "loss_preserve": 0.6458,
+      "preserve_n_pix": 172812
+    },
+    {
+      "shot": 6,
+      "val_miou": 4.41,
+      "per_class_iou": [
+        2.06,
+        6.77
+      ],
+      "loss": 0.731,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.1301,
+      "loser_iou": 0.0236,
+      "box_area_ratio": 0.3452,
+      "loss_preserve": 0.3836,
+      "preserve_n_pix": 224611
+    },
+    {
+      "shot": 7,
+      "val_miou": 4.41,
+      "per_class_iou": [
+        2.06,
+        6.77
+      ],
+      "loss": 0.709,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.1479,
+      "loser_iou": 0.0243,
+      "box_area_ratio": 0.372,
+      "loss_preserve": 0.1675,
+      "preserve_n_pix": 211841
+    },
+    {
+      "shot": 8,
+      "val_miou": 4.44,
+      "per_class_iou": [
+        2.1,
+        6.77
+      ],
+      "loss": 0.761,
+      "winner_k": 1,
+      "loser_k": 2,
+      "shown_pair": [
+        1,
+        2
+      ],
+      "winner_iou": 0.1463,
+      "loser_iou": 0.026,
+      "box_area_ratio": 0.4673,
+      "loss_preserve": 0.6885,
+      "preserve_n_pix": 174106
+    }
+  ]
+}
